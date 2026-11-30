@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Voice-Activated Iron Man Helmet MK-V | Saravan Prasanna</title>
+  <meta name="description" content="Dual-servo articulated faceplate kinematics, offline edge voice triggers, and eye-glow HUD integration.">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/project.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+</head>
+<body style="background-color:var(--paper);">
+
+  <div id="rainbow-progress" aria-hidden="true"></div>
+  <div class="custom-cursor-dot" aria-hidden="true"></div>
+  <div class="custom-cursor-ring" aria-hidden="true"></div>
+  <div id="page-transition-curtain" aria-hidden="true"></div>
+
+  <!-- Sticky Pill Nav -->
+  <div class="site-nav-wrapper">
+    <nav class="site-nav" aria-label="Primary Navigation">
+      <a href="../index.html" class="nav-brand" title="Home">
+        <img src="../assets/images/saravan_profile.png" alt="Saravan Prasanna portrait" class="nav-brand-avatar" width="28" height="28">
+        <span>SARAVAN</span>
+      </a>
+
+      <ul class="nav-links-desktop">
+        <li><a href="../index.html" class="nav-link">Home</a></li>
+        <li><a href="../about.html" class="nav-link">About</a></li>
+        <li><a href="../index.html#projects" class="nav-link active">Projects</a></li>
+        <li><a href="../contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="../assets/Saravan_Prasanna_Resume.pdf" target="_blank" download class="btn-pill btn-pill-primary btn-resume-hide-mobile">Resume PDF</a>
+        <button class="menu-toggle-btn" aria-label="Open Mobile Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Full-Bleed Color Hero -->
+    <header class="project-hero" style="background-color:var(--amber); color:var(--ink);">
+      <div class="container">
+        <a href="../index.html#projects" class="project-back-link" style="color:var(--ink);">← Return to All Projects</a>
+        <h1 class="project-hero-title">Voice-Activated <em class="serif-accent" style="color:var(--cobalt);">Iron Man</em> Helmet MK-V</h1>
+        <p class="project-hero-tagline">
+          Wearable mechatronic helmet engineered with twin articulated 4-bar linkages, offline edge phonetic recognition, and synchronized LED HUD optics.
+        </p>
+
+        <!-- Meta Row -->
+        <div class="project-meta-grid">
+          <div>
+            <div class="meta-col-label">Role</div>
+            <div class="meta-col-val">Mechatronics & Firmware Maker</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Tech Stack</div>
+            <div class="meta-col-val">Arduino Nano · C++ · MG90S Metal Servos · Voice Recognition</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Timeline</div>
+            <div class="meta-col-val">2023 · Wearable Prototype</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Milestone</div>
+            <div class="meta-col-val" style="color:var(--ink);">Autonomous Motorized Faceplate</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Problem & Approach Section -->
+    <section class="project-narrative-section">
+      <div class="container narrative-grid">
+        <div class="narrative-card">
+          <span class="narrative-badge" style="background:rgba(255,107,74,0.2); color:var(--coral);">The Challenge</span>
+          <h3 style="margin-top:14px;">Mechanical Binding & Kinematic Clearance</h3>
+          <p>
+            Standard single-pivot hinges cause the curved faceplate to scrape against forehead and cheek contours during retraction. Additionally, plastic gear servos routinely strip under the inertial shock of abrupt start-stop cycles.
+          </p>
+          <p>
+            Integrating high-current servos, LiPo power regulation, audio amplifiers, and LED eye diffusers into a wearable helmet shell without creating heat pockets or excess weight.
+          </p>
+        </div>
+
+        <div class="narrative-card">
+          <span class="narrative-badge" style="background:rgba(255,176,32,0.3); color:#825300;">The Engineering Solution</span>
+          <h3 style="margin-top:14px;">Synchronized 4-Bar Linkages & PWM Smoothing</h3>
+          <p>
+            Designed a custom 4-bar linkage mechanism with dual high-torque metal-geared MG90S servos. By lifting the faceplate outward by 8mm before sweeping upward, zero friction contact occurs with the inner shell.
+          </p>
+          <p>
+            Embedded an offline phonetic voice recognition module directly into the jaw piece. A non-blocking Arduino state machine smoothly interpolates PWM trajectories, generating cinematic, jerk-free opening and closing arcs.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Diagram Section -->
+    <section class="section-ink section-overlap how-it-works-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="color:var(--amber); font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px;">Kinematic Pipeline</div>
+            <h2>Actuation <em class="serif-accent" style="color:var(--amber);">Architecture</em></h2>
+          </div>
+          <p style="color:var(--ink-subtle); max-width:440px;">From acoustic keyword to synchronized mechanical motion.</p>
+        </div>
+
+        <div class="diagram-container">
+          <div class="flow-diagram-grid">
+            <div class="flow-node">
+              <div class="flow-node-step">Step 01</div>
+              <h4>Acoustic Phonetic Trigger</h4>
+              <p>Hardware DSP detects "Jarvis" and "Open Mask" commands in high ambient noise.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 02</div>
+              <h4>State Machine Check</h4>
+              <p>Firmware validates positional limit boundaries to protect mechanical stops.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 03</div>
+              <h4>Smooth PWM Ramping</h4>
+              <p>Interpolated bezier trajectory drives dual metal servos without mechanical backlash.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 04</div>
+              <h4>HUD & Audio Glow</h4>
+              <p>Eye lenses illuminate via PWM fade while internal speaker sounds boot sequence.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="project-gallery-section section-overlap">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="color:var(--amber); font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px;">Visual Documentation</div>
+            <h2>Build <em class="serif-accent" style="color:var(--coral);">Gallery</em></h2>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="../assets/images/voice_robot.jpg" alt="Motorized helmet servo wiring and chassis linkages" width="640" height="400" loading="lazy">
+            </div>
+            <div class="gallery-caption">Fig 1.0 — 4-bar linkage alignment, dual servo mounting brackets, and wiring harness.</div>
+          </div>
+
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <div style="width:100%; height:100%; background:var(--ink-soft); display:grid; place-items:center; color:var(--amber); font-size:48px;">⛑️</div>
+            </div>
+            <div class="gallery-caption">Fig 1.1 — Wearable ergonomics and eye HUD illumination under low-light testing.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Outcomes Section -->
+    <section class="project-outcomes-section section-overlap">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px; color:var(--amber);">Measured Performance</div>
+            <h2>Build <em class="serif-accent" style="color:var(--cobalt);">Outcomes</em></h2>
+          </div>
+        </div>
+
+        <div class="outcomes-grid">
+          <div class="outcome-card">
+            <div class="outcome-stat">650ms</div>
+            <h4>Cycle Time</h4>
+            <p>Full faceplate opening and closing motion cycle executed with smooth acceleration.</p>
+          </div>
+
+          <div class="outcome-card">
+            <div class="outcome-stat">100%</div>
+            <h4>Edge Offline</h4>
+            <p>Zero internet dependence; dedicated hardware module processes all voice triggers.</p>
+          </div>
+
+          <div class="outcome-card">
+            <div class="outcome-stat">0 deg</div>
+            <h4>Surface Collision</h4>
+            <p>Compound 4-bar lift path completely eliminates scraping across the outer helmet shell.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Navigation -->
+    <nav class="next-project-nav section-overlap" aria-label="Next Project">
+      <div class="container next-nav-inner">
+        <div>
+          <span style="font-size:13px; text-transform:uppercase; letter-spacing:var(--tracking-caps); color:var(--ink-subtle);">Up Next</span>
+          <h3 style="font-size:28px; margin-top:6px;">High-Speed F1 RC Telemetry Car</h3>
+        </div>
+        <a href="f1-rc-car.html" class="next-nav-card" data-transition-color="var(--coral)">
+          <span>Explore System</span>
+          <span style="font-size:20px;">→</span>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/project-diagrams.js"></script>
+</body>
+</html>

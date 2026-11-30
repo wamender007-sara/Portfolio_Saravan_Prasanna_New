@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Civic Intelligence & Grievance NLP | Saravan Prasanna</title>
+  <meta name="description" content="NLP-powered grievance triage, automated spatial clustering, and municipal ticket routing pipeline.">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/project.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+</head>
+<body style="background-color:var(--paper);">
+
+  <div id="rainbow-progress" aria-hidden="true"></div>
+  <div class="custom-cursor-dot" aria-hidden="true"></div>
+  <div class="custom-cursor-ring" aria-hidden="true"></div>
+  <div id="page-transition-curtain" aria-hidden="true"></div>
+
+  <!-- Sticky Pill Nav -->
+  <div class="site-nav-wrapper">
+    <nav class="site-nav" aria-label="Primary Navigation">
+      <a href="../index.html" class="nav-brand" title="Home">
+        <img src="../assets/images/saravan_profile.png" alt="Saravan Prasanna portrait" class="nav-brand-avatar" width="28" height="28">
+        <span>SARAVAN</span>
+      </a>
+
+      <ul class="nav-links-desktop">
+        <li><a href="../index.html" class="nav-link">Home</a></li>
+        <li><a href="../about.html" class="nav-link">About</a></li>
+        <li><a href="../index.html#projects" class="nav-link active">Projects</a></li>
+        <li><a href="../contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="../assets/Saravan_Prasanna_Resume.pdf" target="_blank" download class="btn-pill btn-pill-primary btn-resume-hide-mobile">Resume PDF</a>
+        <button class="menu-toggle-btn" aria-label="Open Mobile Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Full-Bleed Color Hero -->
+    <header class="project-hero" style="background-color:var(--mint); color:var(--ink);">
+      <div class="container">
+        <a href="../index.html#projects" class="project-back-link" style="color:var(--ink);">← Return to All Projects</a>
+        <h1 class="project-hero-title">Civic <em class="serif-accent" style="color:var(--cobalt);">Intelligence</em> Grievance NLP</h1>
+        <p class="project-hero-tagline">
+          NLP-driven municipal triage pipeline that clusters redundant public complaints, verifies geo-coordinates, and prioritizes civic work orders.
+        </p>
+
+        <!-- Meta Row -->
+        <div class="project-meta-grid">
+          <div>
+            <div class="meta-col-label">Role</div>
+            <div class="meta-col-val">ML & Backend Engineer</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Tech Stack</div>
+            <div class="meta-col-val">Python · FastText · PostgreSQL · FastAPI</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Timeline</div>
+            <div class="meta-col-val">2024 · CivicTech Research</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Milestone</div>
+            <div class="meta-col-val" style="color:var(--cobalt);">88.4% Semantic Deduplication</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Problem & Approach Section -->
+    <section class="project-narrative-section">
+      <div class="container narrative-grid">
+        <div class="narrative-card">
+          <span class="narrative-badge" style="background:rgba(255,107,74,0.2); color:var(--coral);">The Challenge</span>
+          <h3 style="margin-top:14px;">Redundant Backlogs & Fragmented Descriptors</h3>
+          <p>
+            When a water pipeline bursts or a road cave-in occurs, hundreds of citizens submit individual grievance tickets across WhatsApp, web portals, and helplines. Each uses different phrasing ("huge ditch on 4th street", "road hole near petrol bunk").
+          </p>
+          <p>
+            Municipal officers spend hours reading duplicate tickets, sending repeated inspection crews to the exact same site while other critical complaints languish in queues.
+          </p>
+        </div>
+
+        <div class="narrative-card">
+          <span class="narrative-badge" style="background:rgba(55,214,163,0.3); color:#006d4e;">The Engineering Solution</span>
+          <h3 style="margin-top:14px;">Semantic Embedding & Spatial Radii Clustering</h3>
+          <p>
+            Designed a two-tier similarity pipeline in Python: first computing semantic text embeddings using lightweight sentence encoders, then intersecting spatial coordinates with a 30-meter PostGIS bounding circle.
+          </p>
+          <p>
+            Identified duplicates are bundled into a single primary ticket with dynamic citizen upvote counts, automatically prioritizing severe disruptions for ward engineers.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Diagram Section -->
+    <section class="section-ink section-overlap how-it-works-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="color:var(--mint); font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px;">Data Pipeline</div>
+            <h2>Deduplication <em class="serif-accent" style="color:var(--mint);">Architecture</em></h2>
+          </div>
+          <p style="color:var(--ink-subtle); max-width:440px;">From unstructured citizen text to deduplicated engineering dispatch.</p>
+        </div>
+
+        <div class="diagram-container">
+          <div class="flow-diagram-grid">
+            <div class="flow-node">
+              <div class="flow-node-step">Step 01</div>
+              <h4>Complaint Ingestion</h4>
+              <p>Unstructured civic reports ingested via API, normalized across regional idioms.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 02</div>
+              <h4>Vector Embedding</h4>
+              <p>Cosine semantic similarity evaluated against unresolved neighborhood tickets.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 03</div>
+              <h4>Spatial Radius Verification</h4>
+              <p>PostGIS validates physical coordinate overlap within a 30-meter radius.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 04</div>
+              <h4>Consolidated Work Order</h4>
+              <p>Master ticket generated with citizen upvote weight and pushed to ward road crew.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="project-gallery-section section-overlap">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="color:var(--mint); font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px;">Visual Documentation</div>
+            <h2>Dashboard <em class="serif-accent" style="color:var(--violet);">Console</em></h2>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="../assets/images/emotion_analytics.jpg" alt="Civic complaint clustering dashboard analytics" width="640" height="400" loading="lazy">
+            </div>
+            <div class="gallery-caption">Fig 1.0 — Real-time NLP complaint clustering and geographic heat map by ward.</div>
+          </div>
+
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <div style="width:100%; height:100%; background:var(--ink-soft); display:grid; place-items:center; color:var(--mint); font-size:48px;">🏙️</div>
+            </div>
+            <div class="gallery-caption">Fig 1.1 — Semantic distance scoring matrix across benchmarked complaint datasets.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Outcomes Section -->
+    <section class="project-outcomes-section section-overlap">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px; color:var(--mint);">Empirical Outcomes</div>
+            <h2>Validation <em class="serif-accent" style="color:var(--cobalt);">Metrics</em></h2>
+          </div>
+        </div>
+
+        <div class="outcomes-grid">
+          <div class="outcome-card">
+            <div class="outcome-stat">88.4%</div>
+            <h4>Deduplication Accuracy</h4>
+            <p>Accurately grouped semantic duplicates without misclassifying separate incidents.</p>
+          </div>
+
+          <div class="outcome-card">
+            <div class="outcome-stat">3.5x</div>
+            <h4>Faster Triage</h4>
+            <p>Reduced manual ticket inspection from 14 minutes to under 4 minutes per incident.</p>
+          </div>
+
+          <div class="outcome-card">
+            <div class="outcome-stat">10,000+</div>
+            <h4>Stress-Tested Reports</h4>
+            <p>Validated across synthetic multi-lingual municipal incident logs with zero crashes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Navigation -->
+    <nav class="next-project-nav section-overlap" aria-label="Next Project">
+      <div class="container next-nav-inner">
+        <div>
+          <span style="font-size:13px; text-transform:uppercase; letter-spacing:var(--tracking-caps); color:var(--ink-subtle);">Up Next</span>
+          <h3 style="font-size:28px; margin-top:6px;">Voice-Activated Iron Man Helmet</h3>
+        </div>
+        <a href="iron-man-helmet.html" class="next-nav-card" data-transition-color="var(--amber)">
+          <span>Explore System</span>
+          <span style="font-size:20px;">→</span>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/project-diagrams.js"></script>
+</body>
+</html>

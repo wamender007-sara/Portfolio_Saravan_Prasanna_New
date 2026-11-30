@@ -1,0 +1,93 @@
+/* ==========================================================================
+   DESIGN TOKENS - SARAVAN PRASANNA PORTFOLIO V2
+   Exact palette, typography, rhythm, shadows, and animation easing.
+   ========================================================================== */
+
+:root {
+  /* Color System */
+  --paper: #F4F1EA;
+  --paper-soft: #ECE8DE;
+  --paper-card: #FFFFFF;
+  --ink: #0E0E10;
+  --ink-soft: #1E1E24;
+  --ink-muted: #52525A;
+  --ink-subtle: #8E8E98;
+
+  --lime: #C6FF3D;
+  --cobalt: #3B4BFF;
+  --coral: #FF6B4A;
+  --violet: #9B6BFF;
+  --amber: #FFB020;
+  --mint: #37D6A3;
+  --white: #FFFFFF;
+
+  /* Typography */
+  --font-ui: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+
+  --tracking-tight: -0.045em;
+  --tracking-normal: -0.015em;
+  --tracking-wide: 0.04em;
+  --tracking-caps: 0.08em;
+
+  /* Layout Rhythm */
+  --section-radius: 44px;
+  --card-radius: 28px;
+  --card-radius-sm: 18px;
+  --pill-radius: 9999px;
+
+  /* Chunky Shadows */
+  --shadow-chunky: 6px 6px 0px var(--ink);
+  --shadow-chunky-sm: 4px 4px 0px var(--ink);
+  --shadow-chunky-hover: 9px 9px 0px var(--ink);
+  --shadow-soft: 0 16px 40px rgba(14, 14, 16, 0.08);
+  --shadow-glow-lime: 0 0 35px rgba(198, 255, 61, 0.35);
+  --shadow-glow-cobalt: 0 0 35px rgba(59, 75, 255, 0.35);
+  --shadow-glow-violet: 0 0 35px rgba(155, 107, 255, 0.35);
+
+  /* Animation & Easing */
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --dur-fast: 180ms;
+  --dur-mid: 360ms;
+  --dur-slow: 650ms;
+  --dur-page: 500ms;
+
+  /* Spacing */
+  --container-max: 1360px;
+  --container-pad: clamp(18px, 4vw, 48px);
+  --nav-height: 72px;
+
+  /* Project Pair Identity Tokens */
+  --p-biped-bg: var(--violet);
+  --p-biped-acc: var(--lime);
+
+  --p-voice-bg: var(--cobalt);
+  --p-voice-acc: var(--coral);
+
+  --p-bus-bg: var(--lime);
+  --p-bus-acc: var(--ink);
+
+  --p-suraksha-bg: var(--coral);
+  --p-suraksha-acc: var(--cobalt);
+
+  --p-civic-bg: var(--mint);
+  --p-civic-acc: var(--violet);
+
+  --p-helmet-bg: var(--amber);
+  --p-helmet-acc: var(--ink);
+
+  --p-f1-bg: var(--coral);
+  --p-f1-acc: var(--mint);
+
+  --p-attendance-bg: var(--cobalt);
+  --p-attendance-acc: var(--lime);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms !important;
+    --dur-mid: 0ms !important;
+    --dur-slow: 0ms !important;
+    --dur-page: 0ms !important;
+  }
+}

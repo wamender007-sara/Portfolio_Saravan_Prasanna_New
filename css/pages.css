@@ -1,0 +1,404 @@
+/* ==========================================================================
+   PAGES.CSS - ABOUT & CONTACT PAGE SPECIFIC STYLES
+   Story layout, Domain skill chips, Engineering timeline,
+   Working contact form, coordinates, and live ticker strip.
+   ========================================================================== */
+
+/* ABOUT PAGE STYLES */
+.about-hero {
+  padding-top: calc(var(--nav-height) + 50px);
+  padding-bottom: 80px;
+  background-color: var(--paper);
+}
+
+.about-intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+@media (max-width: 900px) {
+  .about-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+.about-img-frame {
+  position: relative;
+  border-radius: var(--card-radius);
+  border: 2px solid var(--ink);
+  box-shadow: var(--shadow-chunky);
+  overflow: hidden;
+  aspect-ratio: 1 / 1.08;
+  background-color: var(--paper-soft);
+}
+
+.about-img-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-img-tag {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background-color: var(--lime);
+  color: var(--ink);
+  padding: 6px 16px;
+  border: 1.5px solid var(--ink);
+  border-radius: var(--pill-radius);
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 2px 2px 0px var(--ink);
+}
+
+.about-hero-text h1 {
+  font-size: clamp(38px, 5.8vw, 76px);
+  line-height: 1.0;
+  margin-bottom: 24px;
+}
+
+.about-hero-text p {
+  font-size: clamp(17px, 1.3vw, 20px);
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: var(--ink-soft);
+}
+
+/* Skills Grouped by Domain */
+.skills-domain-section {
+  padding-block: 100px 90px;
+}
+
+.skills-domain-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  margin-top: 48px;
+}
+
+@media (max-width: 800px) {
+  .skills-domain-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.skill-domain-card {
+  background-color: var(--paper-card);
+  border: 2px solid var(--ink);
+  border-radius: var(--card-radius);
+  padding: 34px 28px;
+  box-shadow: var(--shadow-chunky);
+}
+
+.domain-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.domain-header h3 {
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.domain-badge {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: var(--pill-radius);
+  border: 1px solid var(--ink);
+}
+
+.skill-chips-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: var(--pill-radius);
+  border: 1.5px solid var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  transition: transform var(--dur-fast) ease, box-shadow var(--dur-fast) ease;
+  box-shadow: 2px 2px 0px var(--ink);
+}
+
+.skill-chip:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0px var(--ink);
+}
+
+.chip-embedded { background-color: rgba(255, 176, 32, 0.25); }
+.chip-robotics { background-color: rgba(155, 107, 255, 0.25); }
+.chip-ai { background-color: rgba(59, 75, 255, 0.22); }
+.chip-web { background-color: rgba(55, 214, 163, 0.25); }
+
+/* Engineering Timeline Section */
+.timeline-section {
+  padding-block: 100px 110px;
+  background-color: var(--lime);
+  color: var(--ink);
+}
+
+.timeline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 52px;
+  max-width: 980px;
+}
+
+.timeline-item {
+  background-color: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: var(--card-radius);
+  padding: 28px 32px;
+  box-shadow: var(--shadow-chunky);
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 24px;
+  align-items: baseline;
+  transition: transform var(--dur-fast) ease;
+}
+
+.timeline-item:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: var(--shadow-chunky-hover);
+}
+
+@media (max-width: 680px) {
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}
+
+.timeline-date {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-caps);
+  color: var(--cobalt);
+}
+
+.timeline-body h4 {
+  font-size: 21px;
+  margin-bottom: 6px;
+}
+
+.timeline-org {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ink-muted);
+  margin-bottom: 10px;
+}
+
+.timeline-body p {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* Currently Building Strip */
+.currently-building-strip {
+  background-color: var(--ink);
+  color: var(--paper);
+  padding-block: 36px;
+  border-block: 2px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.ticker-inner {
+  display: flex;
+  gap: 40px;
+  width: max-content;
+  animation: ticker-move 32s linear infinite;
+}
+
+.ticker-entry {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: var(--tracking-normal);
+  white-space: nowrap;
+}
+
+.ticker-pulse {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--lime);
+  box-shadow: 0 0 12px var(--lime);
+}
+
+@keyframes ticker-move {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* CONTACT PAGE STYLES */
+.contact-hero {
+  padding-top: calc(var(--nav-height) + 50px);
+  padding-bottom: 110px;
+  background-color: var(--paper);
+}
+
+.contact-layout-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 56px;
+  margin-top: 48px;
+}
+
+@media (max-width: 960px) {
+  .contact-layout-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}
+
+.contact-info-col h1 {
+  font-size: clamp(38px, 5.5vw, 68px);
+  margin-bottom: 20px;
+}
+
+.contact-info-col p {
+  font-size: 17px;
+  line-height: 1.6;
+  margin-bottom: 36px;
+}
+
+.contact-cards-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 40px;
+}
+
+.contact-direct-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 24px;
+  border-radius: var(--card-radius-sm);
+  border: 2px solid var(--ink);
+  background-color: var(--paper-card);
+  box-shadow: var(--shadow-chunky-sm);
+  transition: transform var(--dur-fast) ease;
+}
+.contact-direct-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-chunky);
+}
+
+.contact-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background-color: var(--lime);
+  border: 1.5px solid var(--ink);
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+}
+
+.contact-card-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-caps);
+  color: var(--ink-muted);
+}
+.contact-card-val {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* Working Contact Form */
+.contact-form-card {
+  background-color: var(--paper-card);
+  border: 2px solid var(--ink);
+  border-radius: var(--card-radius);
+  padding: clamp(32px, 4.5vw, 48px);
+  box-shadow: var(--shadow-chunky);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.form-label {
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: var(--tracking-normal);
+  color: var(--ink);
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 14px;
+  border: 2px solid var(--ink);
+  background-color: var(--paper);
+  font-family: var(--font-ui);
+  font-size: 15px;
+  color: var(--ink);
+  transition: border-color var(--dur-fast) ease, box-shadow var(--dur-fast) ease;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: var(--cobalt);
+  box-shadow: 0 0 0 3px rgba(59, 75, 255, 0.2);
+}
+
+.form-textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.form-status-msg {
+  display: none;
+  padding: 14px 18px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.form-status-msg.is-success {
+  display: block;
+  background-color: rgba(55, 214, 163, 0.25);
+  border: 1.5px solid var(--mint);
+  color: #0b6c4b;
+}
+
+.form-status-msg.is-error {
+  display: block;
+  background-color: rgba(255, 107, 74, 0.2);
+  border: 1.5px solid var(--coral);
+  color: #9e230a;
+}

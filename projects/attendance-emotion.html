@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Attendance & Emotion Analytics System | Saravan Prasanna</title>
+  <meta name="description" content="Edge computer vision pipeline combining multi-face identification, emotion tracking, and real-time CPU inference.">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/project.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+</head>
+<body style="background-color:var(--paper);">
+
+  <div id="rainbow-progress" aria-hidden="true"></div>
+  <div class="custom-cursor-dot" aria-hidden="true"></div>
+  <div class="custom-cursor-ring" aria-hidden="true"></div>
+  <div id="page-transition-curtain" aria-hidden="true"></div>
+
+  <!-- Sticky Pill Nav -->
+  <div class="site-nav-wrapper">
+    <nav class="site-nav" aria-label="Primary Navigation">
+      <a href="../index.html" class="nav-brand" title="Home">
+        <img src="../assets/images/saravan_profile.png" alt="Saravan Prasanna portrait" class="nav-brand-avatar" width="28" height="28">
+        <span>SARAVAN</span>
+      </a>
+
+      <ul class="nav-links-desktop">
+        <li><a href="../index.html" class="nav-link">Home</a></li>
+        <li><a href="../about.html" class="nav-link">About</a></li>
+        <li><a href="../index.html#projects" class="nav-link active">Projects</a></li>
+        <li><a href="../contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="../assets/Saravan_Prasanna_Resume.pdf" target="_blank" download class="btn-pill btn-pill-primary btn-resume-hide-mobile">Resume PDF</a>
+        <button class="menu-toggle-btn" aria-label="Open Mobile Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Full-Bleed Color Hero -->
+    <header class="project-hero" style="background-color:var(--cobalt); color:var(--paper);">
+      <div class="container">
+        <a href="../index.html#projects" class="project-back-link" style="color:var(--paper);">← Return to All Projects</a>
+        <h1 class="project-hero-title">Attendance & <em class="serif-accent" style="color:var(--lime);">Emotion</em> Analytics</h1>
+        <p class="project-hero-tagline">
+          CPU-accelerated facial recognition and affective emotion tracking pipeline engineered for high-throughput enterprise verification.
+        </p>
+
+        <!-- Meta Row -->
+        <div class="project-meta-grid">
+          <div>
+            <div class="meta-col-label">Role</div>
+            <div class="meta-col-val">Computer Vision Intern (Nxtsync)</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Tech Stack</div>
+            <div class="meta-col-val">Python · OpenCV · PyTorch · FER2013 CNN</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Timeline</div>
+            <div class="meta-col-val">2024 · Industry Deployment</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Milestone</div>
+            <div class="meta-col-val" style="color:var(--lime);">94.73% Precision @ 20.5 FPS</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Problem & Approach Section -->
+    <section class="project-narrative-section">
+      <div class="container narrative-grid">
+        <div class="narrative-card">
+          <span class="narrative-badge" style="background:rgba(255,107,74,0.2); color:var(--coral);">The Challenge</span>
+          <h3 style="margin-top:14px;">Compute Bottlenecks & GPU Dependency</h3>
+          <p>
+            Most modern deep facial recognition architectures require expensive discrete GPUs to run inference in real time. Deploying these on edge hardware or standard enterprise PCs causes severe latency lag, dropping frame rates to 3–5 FPS when multiple employees walk past.
+          </p>
+          <p>
+            Additionally, traditional attendance systems only mark binary check-ins without measuring engagement or wellness trends.
+          </p>
+        </div>
+
+        <div class="narrative-card">
+          <span class="narrative-badge" style="background:rgba(198,255,61,0.3); color:#3d6100;">The Engineering Solution</span>
+          <h3 style="margin-top:14px;">Quantized CNN & Multi-Threaded Video Pipeline</h3>
+          <p>
+            Architected a multi-threaded processing pipeline decoupling camera frame ingestion from heavy neural inference. Leveraged quantized MobileNet facial feature extractors coupled with an optimized CNN classifier trained on FER2013.
+          </p>
+          <p>
+            By implementing temporal smoothing and dynamic bounding-box interpolation, the system achieves 20.5 FPS real-time processing on standard x86 and ARM CPUs with zero cloud latency.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Diagram Section -->
+    <section class="section-ink section-overlap how-it-works-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="color:var(--lime); font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px;">Computer Vision Pipeline</div>
+            <h2>Inference <em class="serif-accent" style="color:var(--lime);">Architecture</em></h2>
+          </div>
+          <p style="color:var(--ink-subtle); max-width:440px;">Real-time facial vectorization and affective state classification.</p>
+        </div>
+
+        <div class="diagram-container">
+          <div class="flow-diagram-grid">
+            <div class="flow-node">
+              <div class="flow-node-step">Step 01</div>
+              <h4>Asynchronous Frame Ingestion</h4>
+              <p>Camera frames captured via OpenCV threaded buffer to eliminate IO latency.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 02</div>
+              <h4>Face ROI Localization</h4>
+              <p>Rapid face bounding box detector crops facial regions with confidence filtering.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 03</div>
+              <h4>Identity Verification</h4>
+              <p>Euclidean distance comparison matches facial vector against enrolled employee bank.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 04</div>
+              <h4>FER Emotion Classifier</h4>
+              <p>Quantized 7-class CNN detects affective state and logs timestamped telemetry.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="project-gallery-section section-overlap">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="color:var(--cobalt); font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px;">Visual Documentation</div>
+            <h2>Inference <em class="serif-accent" style="color:var(--coral);">Telemetry</em></h2>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="../assets/images/emotion_analytics.jpg" alt="Emotion analytics dashboard and emotion distribution graphs" width="640" height="400" loading="lazy">
+            </div>
+            <div class="gallery-caption">Fig 1.0 — Real-time facial bounding box detection with live emotion probability distribution.</div>
+          </div>
+
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <div style="width:100%; height:100%; background:var(--ink-soft); display:grid; place-items:center; color:var(--lime); font-size:48px;">📊</div>
+            </div>
+            <div class="gallery-caption">Fig 1.1 — Daily employee engagement analytics and attendance verification audit log.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Outcomes Section -->
+    <section class="project-outcomes-section section-overlap">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px; color:var(--cobalt);">Benchmarked Results</div>
+            <h2>Measured <em class="serif-accent" style="color:var(--lime);">Impact</em></h2>
+          </div>
+        </div>
+
+        <div class="outcomes-grid">
+          <div class="outcome-card">
+            <div class="outcome-stat">94.73%</div>
+            <h4>Recognition Precision</h4>
+            <p>Verified across dynamic illumination and variable angle test sets with high fidelity.</p>
+          </div>
+
+          <div class="outcome-card">
+            <div class="outcome-stat">20.5 FPS</div>
+            <h4>CPU Frame Rate</h4>
+            <p>Sustained real-time inference speed on standard quad-core Intel/AMD office hardware.</p>
+          </div>
+
+          <div class="outcome-card">
+            <div class="outcome-stat">7 States</div>
+            <h4>Affective Classes</h4>
+            <p>Classifies neutral, happy, surprise, sadness, anger, fear, and fatigue in real time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Navigation -->
+    <nav class="next-project-nav section-overlap" aria-label="Next Project">
+      <div class="container next-nav-inner">
+        <div>
+          <span style="font-size:13px; text-transform:uppercase; letter-spacing:var(--tracking-caps); color:var(--ink-subtle);">Up Next</span>
+          <h3 style="font-size:28px; margin-top:6px;">Autonomous Biped Walking Robot</h3>
+        </div>
+        <a href="biped-robot.html" class="next-nav-card" data-transition-color="var(--violet)">
+          <span>Explore System</span>
+          <span style="font-size:20px;">→</span>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/project-diagrams.js"></script>
+</body>
+</html>

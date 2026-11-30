@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Autonomous Biped Walking Robot | Saravan Prasanna</title>
+  <meta name="description" content="Custom-engineered two-legged robot featuring inverse kinematics, real-time servo balance compensation, and obstacle traversal.">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/project.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+</head>
+<body style="background-color:var(--paper);">
+
+  <div id="rainbow-progress" aria-hidden="true"></div>
+  <div class="custom-cursor-dot" aria-hidden="true"></div>
+  <div class="custom-cursor-ring" aria-hidden="true"></div>
+  <div id="page-transition-curtain" aria-hidden="true"></div>
+
+  <!-- Sticky Pill Nav -->
+  <div class="site-nav-wrapper">
+    <nav class="site-nav" aria-label="Primary Navigation">
+      <a href="../index.html" class="nav-brand" title="Home">
+        <img src="../assets/images/saravan_profile.png" alt="Saravan Prasanna portrait" class="nav-brand-avatar" width="28" height="28">
+        <span>SARAVAN</span>
+      </a>
+
+      <ul class="nav-links-desktop">
+        <li><a href="../index.html" class="nav-link">Home</a></li>
+        <li><a href="../about.html" class="nav-link">About</a></li>
+        <li><a href="../index.html#projects" class="nav-link active">Projects</a></li>
+        <li><a href="../contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="../assets/Saravan_Prasanna_Resume.pdf" target="_blank" download class="btn-pill btn-pill-primary btn-resume-hide-mobile">Resume PDF</a>
+        <button class="menu-toggle-btn" aria-label="Open Mobile Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Full-Bleed Color Hero -->
+    <header class="project-hero" style="background-color:var(--violet); color:var(--paper);">
+      <div class="container">
+        <a href="../index.html#projects" class="project-back-link" style="color:var(--ink);">← Return to All Projects</a>
+        <h1 class="project-hero-title">Autonomous <em class="serif-accent" style="color:var(--lime);">Biped</em> Walking Robot</h1>
+        <p class="project-hero-tagline">
+          Custom-engineered two-legged robot featuring geometric inverse kinematics, real-time servo balance compensation, and multi-axis trajectory planning.
+        </p>
+
+        <!-- Meta Row -->
+        <div class="project-meta-grid">
+          <div>
+            <div class="meta-col-label">Role</div>
+            <div class="meta-col-val">Hardware & Firmware Architect</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Tech Stack</div>
+            <div class="meta-col-val">ESP32 · C++ · PCA9685 · MPU6050</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Timeline</div>
+            <div class="meta-col-val">2026 · Working Prototype</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Milestone</div>
+            <div class="meta-col-val" style="color:var(--cobalt);">Presented at KPR IGNITTRON'26</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Problem & Approach Section -->
+    <section class="project-narrative-section">
+      <div class="container narrative-grid">
+        <div class="narrative-card">
+          <span class="narrative-badge" style="background:rgba(255,107,74,0.2); color:var(--coral);">The Challenge</span>
+          <h3 style="margin-top:14px;">Inherent Dynamic Instability</h3>
+          <p>
+            Unlike wheeled rovers or quadrupeds with broad polygons of support, a bipedal walker has only one foot on the ground during swing phase. Small servo backlash or minor center-of-mass shifts cause catastrophic tipping.
+          </p>
+          <p>
+            Standard pre-programmed angle loops fail as soon as surface friction or floor angles change by even 2 degrees.
+          </p>
+        </div>
+
+        <div class="narrative-card">
+          <span class="narrative-badge" style="background:rgba(198,255,61,0.3); color:#3d6100;">The Engineering Solution</span>
+          <h3 style="margin-top:14px;">Closed-Loop Kinematic Adaptation</h3>
+          <p>
+            Developed a closed-loop trajectory engine in C++ running on an ESP32. An MPU-6050 6-axis IMU reads pitch and roll at 100 Hz, applying rapid micro-adjustments to hip and ankle roll angles.
+          </p>
+          <p>
+            Utilized PCA9685 I2C 16-channel PWM servo drivers to eliminate jitter and ensure continuous 50 Hz PWM resolution across all leg joints.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Diagram Section -->
+    <section class="section-ink section-overlap how-it-works-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="color:var(--lime); font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px;">Architecture Flow</div>
+            <h2>How It <em class="serif-accent" style="color:var(--lime);">Walks</em> Autonomously</h2>
+          </div>
+          <p style="color:var(--ink-subtle); max-width:440px;">Interactive block flow running at 100 Hz on embedded FreeRTOS tasks.</p>
+        </div>
+
+        <div class="diagram-container">
+          <div class="flow-diagram-grid">
+            <div class="flow-node">
+              <div class="flow-node-step">Step 01</div>
+              <h4>IMU Gyro Telemetry</h4>
+              <p>MPU-6050 samples pitch, roll, and accelerations at 100 Hz over I2C bus.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 02</div>
+              <h4>Gait Generator</h4>
+              <p>Trigonometric sine trajectories compute desired foot clearance and step length.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 03</div>
+              <h4>Inverse Kinematics</h4>
+              <p>Calculates required hip, knee, and ankle joint angles using law of cosines.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 04</div>
+              <h4>PCA9685 PWM Output</h4>
+              <p>Dedicated I2C driver executes microsecond-precise PWM pulses to high-torque metal servos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="project-gallery-section section-overlap">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="color:var(--cobalt); font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px;">Visual Documentation</div>
+            <h2>Prototype <em class="serif-accent" style="color:var(--coral);">Gallery</em></h2>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="../assets/images/voice_robot.jpg" alt="Robot chassis and servo wiring assembly" width="640" height="400" loading="lazy">
+            </div>
+            <div class="gallery-caption">Fig 1.0 — Servo linkages, leg chassis, and micro-controller integration.</div>
+          </div>
+
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <div style="width:100%; height:100%; background:var(--ink-soft); display:grid; place-items:center; color:var(--lime); font-size:48px;">🦾</div>
+            </div>
+            <div class="gallery-caption">Fig 1.1 — Dynamic walking gait telemetry validation at KPR IGNITTRON'26.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Outcomes Section -->
+    <section class="project-outcomes-section section-overlap">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px; color:var(--cobalt);">Quantitative Validation</div>
+            <h2>Project <em class="serif-accent" style="color:var(--cobalt);">Outcomes</em></h2>
+          </div>
+        </div>
+
+        <div class="outcomes-grid">
+          <div class="outcome-card">
+            <div class="outcome-stat">100%</div>
+            <h4>Autonomous Balance</h4>
+            <p>Maintained continuous balance without tethering across 10-meter continuous walking runs.</p>
+          </div>
+
+          <div class="outcome-card">
+            <div class="outcome-stat">100 Hz</div>
+            <h4>Loop Feedback</h4>
+            <p>IMU sensor integration loop responds to tipping torques within 10 milliseconds.</p>
+          </div>
+
+          <div class="outcome-card">
+            <div class="outcome-stat">6-DOF</div>
+            <h4>Kinematic Degrees</h4>
+            <p>Full articulation across hip yaw, pitch, roll, knee bend, and ankle stabilization.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Project Navigation -->
+    <nav class="next-project-nav section-overlap" aria-label="Next Project">
+      <div class="container next-nav-inner">
+        <div>
+          <span style="font-size:13px; text-transform:uppercase; letter-spacing:var(--tracking-caps); color:var(--ink-subtle);">Up Next</span>
+          <h3 style="font-size:28px; margin-top:6px;">AI Voice Companion Robot</h3>
+        </div>
+        <a href="ai-voice-companion.html" class="next-nav-card" data-transition-color="var(--cobalt)">
+          <span>Explore System</span>
+          <span style="font-size:20px;">→</span>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/project-diagrams.js"></script>
+</body>
+</html>

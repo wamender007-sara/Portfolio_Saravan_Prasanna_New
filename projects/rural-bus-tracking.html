@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>SmartBus 360 — Rural & Small-City Bus Tracking | Saravan Prasanna</title>
+  <meta name="description" content="Smart India Hackathon project delivering live 3D bus tracking, offline ticketing, and reliability analytics for rural small cities.">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/project.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+</head>
+<body style="background-color:var(--paper);">
+
+  <div id="rainbow-progress" aria-hidden="true"></div>
+  <div class="custom-cursor-dot" aria-hidden="true"></div>
+  <div class="custom-cursor-ring" aria-hidden="true"></div>
+  <div id="page-transition-curtain" aria-hidden="true"></div>
+
+  <div class="site-nav-wrapper">
+    <nav class="site-nav" aria-label="Primary Navigation">
+      <a href="../index.html" class="nav-brand" title="Home">
+        <img src="../assets/images/saravan_profile.png" alt="Saravan Prasanna portrait" class="nav-brand-avatar" width="28" height="28">
+        <span>SARAVAN</span>
+      </a>
+      <ul class="nav-links-desktop">
+        <li><a href="../index.html" class="nav-link">Home</a></li>
+        <li><a href="../about.html" class="nav-link">About</a></li>
+        <li><a href="../index.html#projects" class="nav-link active">Projects</a></li>
+        <li><a href="../contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="../assets/Saravan_Prasanna_Resume.pdf" target="_blank" download class="btn-pill btn-pill-primary btn-resume-hide-mobile">Resume PDF</a>
+        <button class="menu-toggle-btn" aria-label="Open Mobile Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Hero (Lime + Ink) -->
+    <header class="project-hero" style="background-color:var(--lime); color:var(--ink);">
+      <div class="container">
+        <a href="../index.html#projects" class="project-back-link" style="color:var(--ink);">← Return to All Projects</a>
+        <h1 class="project-hero-title">SmartBus 360 — <em class="serif-accent" style="color:var(--cobalt);">Rural</em> Transit</h1>
+        <p class="project-hero-tagline">
+          Smart India Hackathon project (Team TechStar): A lightweight Intelligent Transport System (ITS) delivering real-time 3D tracking, offline-friendly digital ticketing, and demand analytics for rural and tier-2/3 public bus transit.
+        </p>
+
+        <div class="project-meta-grid">
+          <div>
+            <div class="meta-col-label">Role</div>
+            <div class="meta-col-val">TechStar Team Lead & Architect</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Stack</div>
+            <div class="meta-col-val">Web GPS · 3D Maps · UPI · Node.js</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Competition</div>
+            <div class="meta-col-val" style="color:var(--cobalt);">Smart India Hackathon Finalist</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Status</div>
+            <div class="meta-col-val">Field Pilot Tested</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Narrative Section -->
+    <section class="project-narrative-section">
+      <div class="container narrative-grid">
+        <div class="narrative-card">
+          <span class="narrative-badge" style="background:rgba(255,107,74,0.2); color:var(--coral);">Transit Inefficiency</span>
+          <h3 style="margin-top:14px;">The Rural Transit Blindspot</h3>
+          <p>
+            Millions of rural and small-city commuters waste hours at bus stops due to erratic schedules and complete absence of real-time GPS feeds.
+          </p>
+          <p>
+            Meanwhile, private bus operators bleed revenue through untracked paper ticketing and lack ridership analytics to optimize bus fleet frequencies.
+          </p>
+        </div>
+
+        <div class="narrative-card">
+          <span class="narrative-badge" style="background:rgba(198,255,61,0.3); color:#3d6100;">The Digital Solution</span>
+          <h3 style="margin-top:14px;">Lightweight ITS for Low-Bandwidth</h3>
+          <p>
+            Designed a low-bandwidth web platform that requires zero expensive proprietary hardware on buses — leveraging conductor smartphones for GPS telemetry broadcast.
+          </p>
+          <p>
+            Engineered software-based digital ticketing compatible with UPI and NCMC cards, combined with an administrative heat-map displaying hourly route congestion.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Diagram Flow -->
+    <section class="section-ink section-overlap how-it-works-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="color:var(--lime); font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px;">System Architecture</div>
+            <h2>Transit <em class="serif-accent" style="color:var(--lime);">Information</em> Flow</h2>
+          </div>
+          <p style="color:var(--ink-subtle); max-width:440px;">End-to-end telemetry from conductor app to passenger 3D visualizer.</p>
+        </div>
+
+        <div class="diagram-container">
+          <div class="flow-diagram-grid">
+            <div class="flow-node">
+              <div class="flow-node-step">Node 01</div>
+              <h4>Conductor Telemetry</h4>
+              <p>Conductor mobile device emits low-overhead GPS coordinate packets every 3 seconds.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Node 02</div>
+              <h4>WebSocket Cluster</h4>
+              <p>Node.js broker ingests and computes estimated arrival times (ETAs) based on historical traffic.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Node 03</div>
+              <h4>Commuter 3D Map</h4>
+              <p>Commuters track bus positions along route lines with real-time seat availability indicators.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Node 04</div>
+              <h4>UPI / NCMC Payments</h4>
+              <p>Instant contactless QR ticketing with offline receipt validation for remote areas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="project-gallery-section section-overlap">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="color:var(--cobalt); font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px;">Interface Suite</div>
+            <h2>Live <em class="serif-accent" style="color:var(--coral);">Dashboards</em></h2>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="../assets/images/learnpath.jpg" alt="SmartBus transit management dashboard" width="640" height="400" loading="lazy">
+            </div>
+            <div class="gallery-caption">Fig 1.0 — Fleet analytics dashboard: route schedule adherence and passenger volume.</div>
+          </div>
+
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <div style="width:100%; height:100%; background:var(--ink-soft); display:grid; place-items:center; color:var(--lime); font-size:48px;">🚌 🗺️</div>
+            </div>
+            <div class="gallery-caption">Fig 1.1 — Mobile passenger interface showing live bus pin and crowd density.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Outcomes Section -->
+    <section class="project-outcomes-section section-overlap">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px; color:var(--cobalt);">Hackathon Results</div>
+            <h2>Impact & <em class="serif-accent" style="color:var(--cobalt);">Validation</em></h2>
+          </div>
+        </div>
+
+        <div class="outcomes-grid">
+          <div class="outcome-card">
+            <div class="outcome-stat">&lt; 45s</div>
+            <h4>ETA Accuracy</h4>
+            <p>Predictive algorithm accurately forecasts bus arrival times within 45 seconds.</p>
+          </div>
+
+          <div class="outcome-card">
+            <div class="outcome-stat">100%</div>
+            <h4>Offline Support</h4>
+            <p>Conductors can issue tickets even in complete zero-cellular dead zones with delayed sync.</p>
+          </div>
+
+          <div class="outcome-card">
+            <div class="outcome-stat">Top 5</div>
+            <h4>SIH Selection</h4>
+            <p>Recognized by transport ministry judging panels for exceptional rural cost-effectiveness.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Navigation -->
+    <nav class="next-project-nav section-overlap" aria-label="Next Project">
+      <div class="container next-nav-inner">
+        <div>
+          <span style="font-size:13px; text-transform:uppercase; letter-spacing:var(--tracking-caps); color:var(--ink-subtle);">Up Next</span>
+          <h3 style="font-size:28px; margin-top:6px;">Suraksha Yatra — Tourist Safety Platform</h3>
+        </div>
+        <a href="suraksha-yatra.html" class="next-nav-card" data-transition-color="var(--coral)">
+          <span>Explore System</span>
+          <span style="font-size:20px;">→</span>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/project-diagrams.js"></script>
+</body>
+</html>

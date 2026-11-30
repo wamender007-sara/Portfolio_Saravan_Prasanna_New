@@ -1,0 +1,351 @@
+/* ==========================================================================
+   PROJECT.CSS - PROJECT DETAIL PAGE TEMPLATE STYLING
+   Full-bleed color hero, meta table, interactive architecture diagram,
+   problem/approach blocks, gallery, outcomes, and next project navigation.
+   ========================================================================== */
+
+.project-hero {
+  padding-top: calc(var(--nav-height) + 60px);
+  padding-bottom: 90px;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 2px solid var(--ink);
+}
+
+.project-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-caps);
+  margin-bottom: 32px;
+  padding: 6px 16px;
+  border-radius: var(--pill-radius);
+  border: 1.5px solid var(--ink);
+  background: rgba(255, 255, 255, 0.4);
+  box-shadow: 2px 2px 0px var(--ink);
+  transition: transform var(--dur-fast) ease;
+}
+.project-back-link:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0px var(--ink);
+}
+
+.project-hero-title {
+  font-size: clamp(42px, 7.5vw, 98px);
+  line-height: 0.95;
+  letter-spacing: var(--tracking-tight);
+  margin-bottom: 24px;
+}
+
+.project-hero-tagline {
+  font-size: clamp(18px, 2.2vw, 26px);
+  max-width: 820px;
+  line-height: 1.45;
+  font-weight: 500;
+  margin-bottom: 48px;
+}
+
+/* Meta Row Banner */
+.project-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  background-color: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: var(--card-radius);
+  padding: 24px 32px;
+  box-shadow: var(--shadow-chunky);
+}
+
+@media (max-width: 860px) {
+  .project-meta-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+@media (max-width: 480px) {
+  .project-meta-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.meta-col-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-caps);
+  color: var(--ink-muted);
+  margin-bottom: 6px;
+}
+
+.meta-col-val {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* Problem & Approach Grid */
+.project-narrative-section {
+  padding-block: 100px 90px;
+  background-color: var(--paper);
+}
+
+.narrative-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+@media (max-width: 900px) {
+  .narrative-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+.narrative-card {
+  background-color: var(--paper-card);
+  border: 2px solid var(--ink);
+  border-radius: var(--card-radius);
+  padding: clamp(32px, 4vw, 48px);
+  box-shadow: var(--shadow-chunky);
+}
+
+.narrative-card h3 {
+  font-size: clamp(26px, 3vw, 36px);
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.narrative-badge {
+  font-size: 13px;
+  padding: 4px 12px;
+  border-radius: var(--pill-radius);
+  border: 1px solid var(--ink);
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: var(--tracking-caps);
+}
+
+.narrative-card p {
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+  margin-bottom: 16px;
+}
+
+/* How It Works Diagram Section */
+.how-it-works-section {
+  padding-block: 100px 110px;
+}
+
+.diagram-container {
+  margin-top: 48px;
+  background-color: var(--ink-soft);
+  border: 2px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--card-radius);
+  padding: clamp(32px, 4vw, 56px);
+  box-shadow: var(--shadow-soft);
+  position: relative;
+  overflow-x: auto;
+}
+
+.flow-diagram-grid {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 720px;
+  gap: 20px;
+}
+
+.flow-node {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1.5px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--card-radius-sm);
+  padding: 24px 20px;
+  text-align: center;
+  transition: transform var(--dur-fast) ease, border-color var(--dur-fast) ease;
+}
+
+.flow-node:hover {
+  transform: translateY(-4px);
+  border-color: var(--lime);
+}
+
+.flow-node-step {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-caps);
+  color: var(--lime);
+  margin-bottom: 8px;
+}
+
+.flow-node h4 {
+  font-size: 17px;
+  color: var(--paper);
+  margin-bottom: 8px;
+}
+
+.flow-node p {
+  font-size: 13.5px;
+  color: var(--ink-subtle);
+  line-height: 1.45;
+}
+
+.flow-arrow {
+  color: var(--lime);
+  font-size: 24px;
+  flex-shrink: 0;
+  animation: pulse-arrow 2s infinite ease-in-out;
+}
+
+@keyframes pulse-arrow {
+  0%, 100% { transform: translateX(0); opacity: 0.6; }
+  50% { transform: translateX(6px); opacity: 1; }
+}
+
+/* Gallery Section */
+.project-gallery-section {
+  padding-block: 100px;
+  background-color: var(--paper);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  margin-top: 48px;
+}
+
+@media (max-width: 768px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.gallery-card {
+  border-radius: var(--card-radius);
+  border: 2px solid var(--ink);
+  overflow: hidden;
+  box-shadow: var(--shadow-chunky);
+  background-color: var(--paper-card);
+}
+
+.gallery-img-wrap {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background-color: var(--ink-soft);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gallery-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--dur-mid) var(--ease);
+}
+.gallery-card:hover .gallery-img-wrap img {
+  transform: scale(1.04);
+}
+
+.gallery-caption {
+  padding: 20px 24px;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ink-soft);
+  border-top: 1.5px solid var(--ink);
+  background-color: var(--paper);
+}
+
+/* Outcomes Section */
+.project-outcomes-section {
+  padding-block: 90px 110px;
+  background-color: var(--lime);
+  color: var(--ink);
+}
+
+.outcomes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 48px;
+}
+
+@media (max-width: 900px) {
+  .outcomes-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.outcome-card {
+  background-color: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: var(--card-radius);
+  padding: 34px 28px;
+  box-shadow: var(--shadow-chunky);
+}
+
+.outcome-stat {
+  font-size: clamp(38px, 4vw, 56px);
+  font-weight: 700;
+  letter-spacing: var(--tracking-tight);
+  color: var(--cobalt);
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+.outcome-card h4 {
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.outcome-card p {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
+
+/* Next / Previous Project Navigation */
+.next-project-nav {
+  padding-block: 80px 100px;
+  background-color: var(--ink);
+  color: var(--paper);
+}
+
+.next-nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.next-nav-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 32px;
+  border-radius: var(--pill-radius);
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.05);
+  transition: all var(--dur-fast) var(--ease);
+  color: var(--paper);
+}
+
+.next-nav-card:hover {
+  background: var(--lime);
+  color: var(--ink);
+  border-color: var(--lime);
+  transform: translateY(-2px);
+}

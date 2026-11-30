@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Suraksha Yatra — Tourist Safety Platform | Saravan Prasanna</title>
+  <meta name="description" content="Geo-fenced panic routing, encrypted emergency beacons, and offline fallback telemetry for high-risk transit corridors.">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/project.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+</head>
+<body style="background-color:var(--paper);">
+
+  <div id="rainbow-progress" aria-hidden="true"></div>
+  <div class="custom-cursor-dot" aria-hidden="true"></div>
+  <div class="custom-cursor-ring" aria-hidden="true"></div>
+  <div id="page-transition-curtain" aria-hidden="true"></div>
+
+  <!-- Sticky Pill Nav -->
+  <div class="site-nav-wrapper">
+    <nav class="site-nav" aria-label="Primary Navigation">
+      <a href="../index.html" class="nav-brand" title="Home">
+        <img src="../assets/images/saravan_profile.png" alt="Saravan Prasanna portrait" class="nav-brand-avatar" width="28" height="28">
+        <span>SARAVAN</span>
+      </a>
+
+      <ul class="nav-links-desktop">
+        <li><a href="../index.html" class="nav-link">Home</a></li>
+        <li><a href="../about.html" class="nav-link">About</a></li>
+        <li><a href="../index.html#projects" class="nav-link active">Projects</a></li>
+        <li><a href="../contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="../assets/Saravan_Prasanna_Resume.pdf" target="_blank" download class="btn-pill btn-pill-primary btn-resume-hide-mobile">Resume PDF</a>
+        <button class="menu-toggle-btn" aria-label="Open Mobile Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Full-Bleed Color Hero -->
+    <header class="project-hero" style="background-color:var(--coral); color:var(--paper);">
+      <div class="container">
+        <a href="../index.html#projects" class="project-back-link" style="color:var(--paper);">← Return to All Projects</a>
+        <h1 class="project-hero-title">Suraksha <em class="serif-accent" style="color:var(--lime);">Yatra</em> Tourist Safety</h1>
+        <p class="project-hero-tagline">
+          Geo-fenced panic routing, encrypted emergency beacons, and offline fallback telemetry engineered for high-risk transit corridors and isolated travel hubs.
+        </p>
+
+        <!-- Meta Row -->
+        <div class="project-meta-grid">
+          <div>
+            <div class="meta-col-label">Role</div>
+            <div class="meta-col-val">Full-Stack Architect & Lead</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Tech Stack</div>
+            <div class="meta-col-val">Leaflet.js · PostgreSQL RLS · WebSockets · Node.js</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Timeline</div>
+            <div class="meta-col-val">2024 · SIH Hackathon Edition</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Milestone</div>
+            <div class="meta-col-val" style="color:var(--lime);">Smart India Hackathon Finalist</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Problem & Approach Section -->
+    <section class="project-narrative-section">
+      <div class="container narrative-grid">
+        <div class="narrative-card">
+          <span class="narrative-badge" style="background:rgba(255,107,74,0.2); color:var(--coral);">The Challenge</span>
+          <h3 style="margin-top:14px;">Connectivity Blindspots & Delayed Dispatch</h3>
+          <p>
+            In remote eco-tourism destinations, pilgrims and travelers frequently cross dead zones with zero 4G/5G signals. Standard safety apps fail completely when disconnected, leaving authorities unaware of stranded tourists during landslides or flash floods.
+          </p>
+          <p>
+            Emergency rescue response time averaged over 180 minutes due to lack of real-time coordinate triangulation and fragmented municipal communications.
+          </p>
+        </div>
+
+        <div class="narrative-card">
+          <span class="narrative-badge" style="background:rgba(59,75,255,0.2); color:var(--cobalt);">The Engineering Solution</span>
+          <h3 style="margin-top:14px;">Geo-Spatial Polygons with Offline Fallback</h3>
+          <p>
+            Engineered an offline-first PWA coupled with PostgreSQL Row-Level Security (RLS) and PostGIS spatial indexing. When network vanishes, high-resolution risk coordinates remain accessible via IndexedDB local caching.
+          </p>
+          <p>
+            A sub-second WebSocket dispatch stream automatically broadcasts tourist status updates and SOS beacons to police checkpoints and forest ranger consoles the microsecond connectivity blips back.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Diagram Section -->
+    <section class="section-ink section-overlap how-it-works-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="color:var(--coral); font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px;">Incident Lifecycle</div>
+            <h2>Emergency <em class="serif-accent" style="color:var(--coral);">Signal</em> Pipeline</h2>
+          </div>
+          <p style="color:var(--ink-subtle); max-width:440px;">End-to-end telemetry propagation under compromised connectivity.</p>
+        </div>
+
+        <div class="diagram-container">
+          <div class="flow-diagram-grid">
+            <div class="flow-node">
+              <div class="flow-node-step">Step 01</div>
+              <h4>Geo-Spatial Ingestion</h4>
+              <p>Tourist GPS coordinate stream evaluated against PostGIS hazardous hazard boundaries.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 02</div>
+              <h4>Offline Queue Sync</h4>
+              <p>IndexedDB buffers timestamped distress packets and vital telemetry if network drops.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 03</div>
+              <h4>WebSocket Dispatch</h4>
+              <p>Zero-latency alert packet dispatched to municipal authority command center.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 04</div>
+              <h4>Ranger Triangulation</h4>
+              <p>Nearest emergency patrol receives vector routing and bearing to traveler coordinate.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="project-gallery-section section-overlap">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="color:var(--coral); font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px;">Visual Documentation</div>
+            <h2>Interface <em class="serif-accent" style="color:var(--cobalt);">System</em></h2>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="../assets/images/learnpath.jpg" alt="Suraksha Yatra interactive map interface" width="640" height="400" loading="lazy">
+            </div>
+            <div class="gallery-caption">Fig 1.0 — Real-time geospatial cluster map and tourist SOS dispatch dashboard.</div>
+          </div>
+
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <div style="width:100%; height:100%; background:var(--ink-soft); display:grid; place-items:center; color:var(--coral); font-size:48px;">🛡️</div>
+            </div>
+            <div class="gallery-caption">Fig 1.1 — Smart India Hackathon internal testing and real-time stress testing harness.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Outcomes Section -->
+    <section class="project-outcomes-section section-overlap">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px; color:var(--coral);">Quantitative Impact</div>
+            <h2>Platform <em class="serif-accent" style="color:var(--lime);">Impact</em></h2>
+          </div>
+        </div>
+
+        <div class="outcomes-grid">
+          <div class="outcome-card">
+            <div class="outcome-stat">986+</div>
+            <h4>Mapped Points</h4>
+            <p>Geocoded tourist points of interest and mountain trail corridors indexed across regions.</p>
+          </div>
+
+          <div class="outcome-card">
+            <div class="outcome-stat">&lt; 1.2s</div>
+            <h4>Dispatch Latency</h4>
+            <p>Instantaneous WebSocket alert propagation from tourist trigger to command center.</p>
+          </div>
+
+          <div class="outcome-card">
+            <div class="outcome-stat">Top 5</div>
+            <h4>Hackathon Rank</h4>
+            <p>Selected among top finalist teams nationwide out of 450+ submissions at SIH 2024.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Navigation -->
+    <nav class="next-project-nav section-overlap" aria-label="Next Project">
+      <div class="container next-nav-inner">
+        <div>
+          <span style="font-size:13px; text-transform:uppercase; letter-spacing:var(--tracking-caps); color:var(--ink-subtle);">Up Next</span>
+          <h3 style="font-size:28px; margin-top:6px;">Civic Intelligence & Grievance NLP</h3>
+        </div>
+        <a href="civic-intelligence.html" class="next-nav-card" data-transition-color="var(--mint)">
+          <span>Explore System</span>
+          <span style="font-size:20px;">→</span>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/project-diagrams.js"></script>
+</body>
+</html>
