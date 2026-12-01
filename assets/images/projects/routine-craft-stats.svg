@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="1200" height="750" fill="#0E0E10"/>
+  <rect x="44" y="34" width="1112" height="68" rx="18" fill="#181820" stroke="#9B6BFF" stroke-width="2.5"/>
+  <text x="80" y="76" fill="#F4F1EA" font-size="24" font-weight="700">RoutineCraft · 24-Hour Adaptive State &amp; Study Workload Engine</text>
+  <rect x="920" y="48" width="212" height="40" rx="20" fill="#C6FF3D"/>
+  <text x="1026" y="74" text-anchor="middle" fill="#0E0E10" font-size="15" font-weight="700">JETPACK COMPOSE</text>
+
+  <!-- Weekly Balance Bars -->
+  <rect x="44" y="128" width="660" height="582" rx="24" fill="#181820" stroke="#2D2D38" stroke-width="2"/>
+  <text x="80" y="176" fill="#F4F1EA" font-size="22" font-weight="700">Daily Adaptive Time Allocation (AI &amp; DS Cohort)</text>
+  <rect x="80" y="218" width="584" height="74" rx="16" fill="#231D38" stroke="#9B6BFF" stroke-width="2"/>
+  <text x="106" y="252" fill="#C6FF3D" font-size="15" font-weight="700">05:40 AM – 07:15 AM · DEEP FOCUS SPRINT</text>
+  <text x="106" y="276" fill="#E2DFD7" font-size="14">Algorithm revision &amp; core problem solving before commute</text>
+
+  <rect x="80" y="312" width="584" height="74" rx="16" fill="#1D2332" stroke="#3B4BFF" stroke-width="2"/>
+  <text x="106" y="346" fill="#37D6A3" font-size="15" font-weight="700">07:15 AM – 04:30 PM · COMMUTE &amp; LECTURE HOURS</text>
+  <text x="106" y="370" fill="#E2DFD7" font-size="14">Transit windows separated from classroom AI/DS timetable</text>
+
+  <rect x="80" y="406" width="584" height="74" rx="16" fill="#232B1D" stroke="#C6FF3D" stroke-width="2"/>
+  <text x="106" y="440" fill="#C6FF3D" font-size="15" font-weight="700">06:00 PM – 10:00 PM · ADAPTIVE EVENING STUDY</text>
+  <text x="106" y="464" fill="#E2DFD7" font-size="14">Auto-rebalances unfinished lab tasks &amp; exam prep blocks</text>
+
+  <!-- Streak Bar -->
+  <rect x="80" y="512" width="584" height="164" rx="18" fill="#0E0E10" stroke="#2D2D38" stroke-width="1.5"/>
+  <text x="106" y="550" fill="#F4F1EA" font-size="18" font-weight="700">Weekly Study Rhythm</text>
+  <rect x="106" y="576" width="64" height="72" rx="10" fill="#9B6BFF"/>
+  <rect x="190" y="562" width="64" height="86" rx="10" fill="#C6FF3D"/>
+  <rect x="274" y="582" width="64" height="66" rx="10" fill="#9B6BFF"/>
+  <rect x="358" y="566" width="64" height="82" rx="10" fill="#C6FF3D"/>
+  <rect x="442" y="554" width="64" height="94" rx="10" fill="#37D6A3"/>
+  <rect x="526" y="572" width="64" height="76" rx="10" fill="#9B6BFF"/>
+
+  <!-- Right Card -->
+  <rect x="732" y="128" width="424" height="582" rx="24" fill="#F4F1EA" stroke="#0E0E10" stroke-width="3"/>
+  <text x="768" y="176" fill="#0E0E10" font-size="22" font-weight="700">Kotlin State Architecture</text>
+  <rect x="768" y="210" width="352" height="120" rx="18" fill="#FFFFFF" stroke="#0E0E10" stroke-width="2"/>
+  <text x="794" y="248" fill="#9B6BFF" font-size="14" font-weight="700">DECLARATIVE COMPOSE UI</text>
+  <text x="794" y="282" fill="#0E0E10" font-size="19" font-weight="700">Zero-Bloat Student UX</text>
+  <text x="794" y="308" fill="#5A5A62" font-size="14">Built specifically for daily commute friction</text>
+
+  <rect x="768" y="352" width="352" height="120" rx="18" fill="#FFFFFF" stroke="#0E0E10" stroke-width="2"/>
+  <text x="794" y="390" fill="#3B4BFF" font-size="14" font-weight="700">5:40 AM ANCHOR</text>
+  <text x="794" y="424" fill="#0E0E10" font-size="19" font-weight="700">Habit Consistency First</text>
+  <text x="794" y="450" fill="#5A5A62" font-size="14">High-leverage morning blocks protected daily</text>
+
+  <rect x="768" y="498" width="352" height="176" rx="18" fill="#9B6BFF" stroke="#0E0E10" stroke-width="2"/>
+  <text x="794" y="544" fill="#C6FF3D" font-size="42" font-weight="700">24-Hr Cycle</text>
+  <text x="794" y="582" fill="#FFFFFF" font-size="17" font-weight="600">Kotlin · Jetpack Compose · Android</text>
+  <text x="794" y="618" fill="#E2DFD7" font-size="14">Engineered for AI &amp; Data Science</text>
+  <text x="794" y="640" fill="#E2DFD7" font-size="14">undergraduate schedules.</text>
+</svg>

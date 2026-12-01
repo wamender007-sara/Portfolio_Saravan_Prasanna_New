@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="1200" height="750" fill="#F4F1EA"/>
+  <!-- Top Bar -->
+  <rect x="44" y="34" width="1112" height="68" rx="18" fill="#0E0E10"/>
+  <circle cx="84" cy="68" r="14" fill="#FFB020"/>
+  <text x="114" y="75" fill="#F4F1EA" font-size="24" font-weight="700">ResumeAI · Client-Side ATS &amp; Keyword Engine</text>
+  <rect x="920" y="48" width="212" height="40" rx="20" fill="#C6FF3D"/>
+  <text x="1026" y="74" text-anchor="middle" fill="#0E0E10" font-size="15" font-weight="700">100% LOCAL PDF.JS</text>
+
+  <!-- Left Column: Dropzone & ATS Gauge -->
+  <rect x="44" y="126" width="520" height="240" rx="24" fill="#FFFFFF" stroke="#0E0E10" stroke-width="3"/>
+  <rect x="68" y="150" width="472" height="192" rx="16" fill="#FAF8F3" stroke="#0E0E10" stroke-width="2" stroke-dasharray="10 8"/>
+  <rect x="278" y="172" width="52" height="64" rx="8" fill="#FFB020" stroke="#0E0E10" stroke-width="2.5"/>
+  <line x1="290" y1="194" x2="318" y2="194" stroke="#0E0E10" stroke-width="3"/>
+  <line x1="290" y1="208" x2="318" y2="208" stroke="#0E0E10" stroke-width="3"/>
+  <line x1="290" y1="222" x2="310" y2="222" stroke="#0E0E10" stroke-width="3"/>
+  <text x="304" y="268" text-anchor="middle" fill="#0E0E10" font-size="22" font-weight="700">PDF / DOCX / TXT Parsed Locally</text>
+  <rect x="194" y="286" width="220" height="36" rx="18" fill="#0E0E10"/>
+  <text x="304" y="309" text-anchor="middle" fill="#C6FF3D" font-size="14" font-weight="600">saravan_resume_2026.pdf</text>
+
+  <rect x="44" y="390" width="520" height="320" rx="24" fill="#FFFFFF" stroke="#0E0E10" stroke-width="3"/>
+  <text x="80" y="434" fill="#0E0E10" font-size="22" font-weight="700">ATS Compatibility &amp; Parse Integrity</text>
+  <!-- Gauge Arc -->
+  <path d="M 164 600 A 140 140 0 0 1 444 600" fill="none" stroke="#E5E1D8" stroke-width="26" stroke-linecap="round"/>
+  <path d="M 164 600 A 140 140 0 0 1 412 512" fill="none" stroke="#3B4BFF" stroke-width="26" stroke-linecap="round"/>
+  <path d="M 412 512 A 140 140 0 0 1 440 568" fill="none" stroke="#FFB020" stroke-width="26" stroke-linecap="round"/>
+  <text x="304" y="582" text-anchor="middle" fill="#0E0E10" font-size="54" font-weight="700">88 / 100</text>
+  <text x="304" y="618" text-anchor="middle" fill="#5A5A62" font-size="17" font-weight="600">Zero Server Upload · Privacy Preserved</text>
+  <rect x="116" y="646" width="180" height="38" rx="19" fill="#37D6A3" stroke="#0E0E10" stroke-width="2"/>
+  <text x="206" y="670" text-anchor="middle" fill="#0E0E10" font-size="14" font-weight="700">Sections Validated</text>
+  <rect x="312" y="646" width="180" height="38" rx="19" fill="#FFB020" stroke="#0E0E10" stroke-width="2"/>
+  <text x="402" y="670" text-anchor="middle" fill="#0E0E10" font-size="14" font-weight="700">Offline Cache Ready</text>
+
+  <!-- Right Column: Keyword Analysis & Gemini Co-Pilot -->
+  <rect x="592" y="126" width="564" height="240" rx="24" fill="#FFFFFF" stroke="#0E0E10" stroke-width="3"/>
+  <text x="628" y="170" fill="#0E0E10" font-size="22" font-weight="700">Role Keyword Coverage (SWE / ML Track)</text>
+  <rect x="628" y="198" width="112" height="40" rx="20" fill="#C6FF3D" stroke="#0E0E10" stroke-width="2"/>
+  <text x="684" y="223" text-anchor="middle" fill="#0E0E10" font-size="15" font-weight="700">Python</text>
+  <rect x="754" y="198" width="132" height="40" rx="20" fill="#C6FF3D" stroke="#0E0E10" stroke-width="2"/>
+  <text x="820" y="223" text-anchor="middle" fill="#0E0E10" font-size="15" font-weight="700">TypeScript</text>
+  <rect x="900" y="198" width="124" height="40" rx="20" fill="#C6FF3D" stroke="#0E0E10" stroke-width="2"/>
+  <text x="962" y="223" text-anchor="middle" fill="#0E0E10" font-size="15" font-weight="700">REST APIs</text>
+  <rect x="1038" y="198" width="88" height="40" rx="20" fill="#C6FF3D" stroke="#0E0E10" stroke-width="2"/>
+  <text x="1082" y="223" text-anchor="middle" fill="#0E0E10" font-size="15" font-weight="700">SQL</text>
+
+  <rect x="628" y="256" width="144" height="40" rx="20" fill="#FFB020" stroke="#0E0E10" stroke-width="2"/>
+  <text x="700" y="281" text-anchor="middle" fill="#0E0E10" font-size="15" font-weight="700">+ Docker</text>
+  <rect x="786" y="256" width="144" height="40" rx="20" fill="#FFB020" stroke="#0E0E10" stroke-width="2"/>
+  <text x="858" y="281" text-anchor="middle" fill="#0E0E10" font-size="15" font-weight="700">+ CI/CD</text>
+  <rect x="944" y="256" width="182" height="40" rx="20" fill="#FFB020" stroke="#0E0E10" stroke-width="2"/>
+  <text x="1035" y="281" text-anchor="middle" fill="#0E0E10" font-size="15" font-weight="700">+ Unit Testing</text>
+  <text x="628" y="334" fill="#5A5A62" font-size="15" font-weight="600">VSB College Senior Placement Mode · Deterministic + Gemini Scoring</text>
+
+  <rect x="592" y="390" width="564" height="320" rx="24" fill="#0E0E10"/>
+  <text x="628" y="436" fill="#FFB020" font-size="22" font-weight="700">Gemini STAR Bullet Rewriter</text>
+  <rect x="628" y="458" width="492" height="86" rx="14" fill="#1C1C22" stroke="#363640" stroke-width="1.5"/>
+  <text x="648" y="486" fill="#9A9AA6" font-size="13" font-weight="700">ORIGINAL DRAFT</text>
+  <text x="648" y="518" fill="#E2DFD7" font-size="16">"Built face recognition attendance project in Python and Flask."</text>
+
+  <rect x="628" y="564" width="492" height="114" rx="14" fill="#162138" stroke="#3B4BFF" stroke-width="2.5"/>
+  <text x="648" y="592" fill="#C6FF3D" font-size="13" font-weight="700">STAR CO-PILOT REWRITE</text>
+  <text x="648" y="622" fill="#FFFFFF" font-size="15">"Engineered an offline OpenCV + FER2013 CNN attendance system,</text>
+  <text x="648" y="646" fill="#FFFFFF" font-size="15">achieving 94.73% precision &amp; 20.5 FPS CPU inference via CLAHE."</text>
+</svg>

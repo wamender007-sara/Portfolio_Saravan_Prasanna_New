@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="1200" height="750" fill="#F4F1EA"/>
+  <!-- Top Header -->
+  <rect x="44" y="34" width="1112" height="68" rx="18" fill="#C6FF3D" stroke="#0E0E10" stroke-width="3"/>
+  <text x="80" y="76" fill="#0E0E10" font-size="24" font-weight="700">SmartBus 360 · Conductor Ticketing &amp; Demand Analytics</text>
+  <rect x="920" y="48" width="212" height="40" rx="20" fill="#0E0E10"/>
+  <text x="1026" y="74" text-anchor="middle" fill="#C6FF3D" font-size="15" font-weight="700">TEAM TECHSTAR · SIH</text>
+
+  <!-- Left Card: Conductor Software POS -->
+  <rect x="44" y="128" width="460" height="582" rx="28" fill="#0E0E10"/>
+  <text x="80" y="176" fill="#C6FF3D" font-size="20" font-weight="700">Conductor Digital Ticket Pass</text>
+  <text x="80" y="202" fill="#9A9AA6" font-size="14">Software-based issuance · Zero proprietary hardware</text>
+
+  <rect x="80" y="226" width="388" height="236" rx="20" fill="#1B1B22" stroke="#37D6A3" stroke-width="2"/>
+  <text x="106" y="264" fill="#F4F1EA" font-size="18" font-weight="700">Route 14B · Rural Express</text>
+  <text x="106" y="294" fill="#B5B5C0" font-size="15">Origin: Pollachi Stand -> Kinathukadavu</text>
+  <text x="106" y="336" fill="#C6FF3D" font-size="38" font-weight="700">INR 25.00</text>
+  <rect x="106" y="358" width="150" height="36" rx="18" fill="#3B4BFF"/>
+  <text x="181" y="381" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">UPI / NCMC PAY</text>
+  <rect x="272" y="358" width="170" height="36" rx="18" fill="#37D6A3"/>
+  <text x="357" y="381" text-anchor="middle" fill="#0E0E10" font-size="14" font-weight="700">TICKET ISSUED</text>
+  <text x="106" y="434" fill="#9A9AA6" font-size="13">Synced cleanly with commuter ETA tracker &amp; depot log</text>
+
+  <rect x="80" y="486" width="388" height="190" rx="20" fill="#1B1B22" stroke="#2D2D36" stroke-width="1.5"/>
+  <text x="106" y="524" fill="#F4F1EA" font-size="18" font-weight="700">Live Trip GPS Heartbeat</text>
+  <circle cx="122" cy="566" r="8" fill="#C6FF3D"/>
+  <text x="144" y="572" fill="#E2DFD7" font-size="15">Telemetry Active · Next Stop: 4 mins</text>
+  <circle cx="122" cy="606" r="8" fill="#3B4BFF"/>
+  <text x="144" y="612" fill="#E2DFD7" font-size="15">Seat Load Factor: Moderate (64%)</text>
+  <circle cx="122" cy="646" r="8" fill="#37D6A3"/>
+  <text x="144" y="652" fill="#E2DFD7" font-size="15">3D Map Marker Streaming to Commuters</text>
+
+  <!-- Right Card: Transit Manager Reliability Analytics -->
+  <rect x="532" y="128" width="624" height="582" rx="28" fill="#FFFFFF" stroke="#0E0E10" stroke-width="3"/>
+  <text x="572" y="176" fill="#0E0E10" font-size="24" font-weight="700">Transit Manager · Demand &amp; Reliability</text>
+  <text x="572" y="204" fill="#5A5A62" font-size="15">Hourly commuter load and schedule adherence across rural hubs</text>
+
+  <!-- Bar Chart -->
+  <line x1="582" y1="450" x2="1116" y2="450" stroke="#0E0E10" stroke-width="2"/>
+  <rect x="606" y="340" width="54" height="110" rx="10" fill="#3B4BFF"/>
+  <rect x="684" y="260" width="54" height="190" rx="10" fill="#C6FF3D" stroke="#0E0E10" stroke-width="2"/>
+  <rect x="762" y="310" width="54" height="140" rx="10" fill="#3B4BFF"/>
+  <rect x="840" y="370" width="54" height="80" rx="10" fill="#9B6BFF"/>
+  <rect x="918" y="280" width="54" height="170" rx="10" fill="#C6FF3D" stroke="#0E0E10" stroke-width="2"/>
+  <rect x="996" y="246" width="54" height="204" rx="10" fill="#FF6B4A"/>
+  <text x="633" y="476" text-anchor="middle" fill="#0E0E10" font-size="14" font-weight="600">6AM</text>
+  <text x="711" y="476" text-anchor="middle" fill="#0E0E10" font-size="14" font-weight="600">8AM</text>
+  <text x="789" y="476" text-anchor="middle" fill="#0E0E10" font-size="14" font-weight="600">11AM</text>
+  <text x="867" y="476" text-anchor="middle" fill="#0E0E10" font-size="14" font-weight="600">2PM</text>
+  <text x="945" y="476" text-anchor="middle" fill="#0E0E10" font-size="14" font-weight="600">5PM</text>
+  <text x="1023" y="476" text-anchor="middle" fill="#0E0E10" font-size="14" font-weight="600">7PM</text>
+
+  <!-- Summary Boxes -->
+  <rect x="572" y="514" width="262" height="162" rx="18" fill="#FAF8F3" stroke="#0E0E10" stroke-width="2"/>
+  <text x="598" y="554" fill="#3B4BFF" font-size="14" font-weight="700">COMMUTER EXPERIENCE</text>
+  <text x="598" y="592" fill="#0E0E10" font-size="22" font-weight="700">3D Live Bus ETAs</text>
+  <text x="598" y="624" fill="#5A5A62" font-size="14">Reduces uncertain roadside wait times</text>
+  <text x="598" y="648" fill="#5A5A62" font-size="14">for small-city &amp; village riders.</text>
+
+  <rect x="854" y="514" width="262" height="162" rx="18" fill="#FAF8F3" stroke="#0E0E10" stroke-width="2"/>
+  <text x="880" y="554" fill="#0E0E10" font-size="14" font-weight="700">DIGITAL CONVERSION</text>
+  <text x="880" y="592" fill="#0E0E10" font-size="22" font-weight="700">UPI / NCMC Ready</text>
+  <text x="880" y="624" fill="#5A5A62" font-size="14">Transparent fare audit trail &amp; peak</text>
+  <text x="880" y="648" fill="#5A5A62" font-size="14">route dispatch optimization.</text>
+</svg>

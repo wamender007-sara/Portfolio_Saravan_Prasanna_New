@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="1200" height="750" fill="#0E0E10"/>
+  <rect x="44" y="34" width="1112" height="68" rx="18" fill="#FF6B4A"/>
+  <text x="80" y="76" fill="#F4F1EA" font-size="24" font-weight="700">Apex F1 RC Car · 2.4GHz RF &amp; 6-Axis IMU Yaw Telemetry</text>
+  <rect x="920" y="48" width="212" height="40" rx="20" fill="#37D6A3"/>
+  <text x="1026" y="74" text-anchor="middle" fill="#0E0E10" font-size="15" font-weight="700">42 KM/H TELEMETRY</text>
+
+  <!-- 3 Stat Cards -->
+  <rect x="44" y="128" width="352" height="148" rx="22" fill="#181820" stroke="#FF6B4A" stroke-width="2.5"/>
+  <text x="76" y="168" fill="#FF6B4A" font-size="14" font-weight="700">CLOCKED PEAK SPEED</text>
+  <text x="76" y="232" fill="#FFFFFF" font-size="52" font-weight="700">42 km/h</text>
+
+  <rect x="424" y="128" width="352" height="148" rx="22" fill="#181820" stroke="#37D6A3" stroke-width="2.5"/>
+  <text x="456" y="168" fill="#37D6A3" font-size="14" font-weight="700">NRF24L01+ RF LATENCY</text>
+  <text x="456" y="232" fill="#FFFFFF" font-size="52" font-weight="700">&lt; 15 ms</text>
+
+  <rect x="804" y="128" width="352" height="148" rx="22" fill="#C6FF3D"/>
+  <text x="836" y="168" fill="#0E0E10" font-size="14" font-weight="700">UNBROKEN RF RANGE</text>
+  <text x="836" y="232" fill="#0E0E10" font-size="52" font-weight="700">120 m</text>
+
+  <!-- Telemetry Wave Plot -->
+  <rect x="44" y="304" width="1112" height="406" rx="24" fill="#181820" stroke="#2D2D38" stroke-width="2"/>
+  <text x="82" y="354" fill="#F4F1EA" font-size="22" font-weight="700">Live Chassis Lateral G-Force &amp; Electronic Yaw Damping</text>
+  <line x1="82" y1="530" x2="1114" y2="530" stroke="#2E2E3A" stroke-width="2" stroke-dasharray="8 6"/>
+  <path d="M 82 590 C 190 590, 260 400, 380 410 C 500 420, 560 520, 680 430 C 800 340, 920 450, 1110 420" fill="none" stroke="#FF6B4A" stroke-width="5"/>
+  <path d="M 82 530 C 190 530, 260 490, 380 510 C 500 530, 560 545, 680 525 C 800 505, 920 530, 1110 528" fill="none" stroke="#37D6A3" stroke-width="5"/>
+  <text x="82" y="660" fill="#FF6B4A" font-size="15" font-weight="700">— Track Velocity Curve</text>
+  <text x="310" y="660" fill="#37D6A3" font-size="15" font-weight="700">— ESP32 Gyro Counter-Steer Correction</text>
+</svg>

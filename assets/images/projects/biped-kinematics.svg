@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="1200" height="750" fill="#0E0E10"/>
+  <!-- Top Bar -->
+  <rect x="44" y="34" width="1112" height="68" rx="18" fill="#9B6BFF"/>
+  <text x="80" y="76" fill="#F4F1EA" font-size="24" font-weight="700">Biped Robot · 6-DOF Inverse Kinematics &amp; 100 Hz IMU Stabilization</text>
+  <rect x="920" y="48" width="212" height="40" rx="20" fill="#C6FF3D"/>
+  <text x="1026" y="74" text-anchor="middle" fill="#0E0E10" font-size="15" font-weight="700">KPR IGNITTRON'26</text>
+
+  <!-- Left Schematic: Leg Kinematic Chain -->
+  <rect x="44" y="128" width="520" height="582" rx="24" fill="#181820" stroke="#2D2D38" stroke-width="2"/>
+  <text x="80" y="176" fill="#C6FF3D" font-size="20" font-weight="700">Sagittal &amp; Roll Joint Vectors</text>
+  <!-- Grid Lines -->
+  <line x1="120" y1="220" x2="120" y2="630" stroke="#2D2D38" stroke-width="1"/>
+  <line x1="260" y1="220" x2="260" y2="630" stroke="#2D2D38" stroke-width="1"/>
+  <line x1="400" y1="220" x2="400" y2="630" stroke="#2D2D38" stroke-width="1"/>
+  <line x1="80" y1="360" x2="520" y2="360" stroke="#2D2D38" stroke-width="1"/>
+  <line x1="80" y1="500" x2="520" y2="500" stroke="#2D2D38" stroke-width="1"/>
+
+  <!-- Pelvis Bar -->
+  <rect x="200" y="250" width="200" height="36" rx="10" fill="#3B4BFF" stroke="#F4F1EA" stroke-width="2"/>
+  <text x="300" y="274" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">ESP32 + MPU-6050</text>
+  <!-- Left Leg Chain -->
+  <line x1="240" y1="286" x2="200" y2="410" stroke="#C6FF3D" stroke-width="10" stroke-linecap="round"/>
+  <line x1="200" y1="410" x2="245" y2="556" stroke="#9B6BFF" stroke-width="10" stroke-linecap="round"/>
+  <rect x="195" y="556" width="96" height="22" rx="8" fill="#F4F1EA"/>
+  <!-- Right Leg Chain -->
+  <line x1="360" y1="286" x2="392" y2="410" stroke="#C6FF3D" stroke-width="10" stroke-linecap="round"/>
+  <line x1="392" y1="410" x2="360" y2="556" stroke="#9B6BFF" stroke-width="10" stroke-linecap="round"/>
+  <rect x="318" y="556" width="96" height="22" rx="8" fill="#F4F1EA"/>
+  <!-- Servo Joints -->
+  <circle cx="240" cy="286" r="12" fill="#FF6B4A" stroke="#0E0E10" stroke-width="3"/>
+  <circle cx="200" cy="410" r="12" fill="#FF6B4A" stroke="#0E0E10" stroke-width="3"/>
+  <circle cx="245" cy="556" r="12" fill="#FF6B4A" stroke="#0E0E10" stroke-width="3"/>
+  <circle cx="360" cy="286" r="12" fill="#FF6B4A" stroke="#0E0E10" stroke-width="3"/>
+  <circle cx="392" cy="410" r="12" fill="#FF6B4A" stroke="#0E0E10" stroke-width="3"/>
+  <circle cx="360" cy="556" r="12" fill="#FF6B4A" stroke="#0E0E10" stroke-width="3"/>
+
+  <text x="300" y="628" text-anchor="middle" fill="#B5B5C0" font-size="15">θ_hip, θ_knee, θ_ankle solved dynamically via Law of Cosines</text>
+
+  <!-- Right Panel: IMU Pitch/Roll Waveform -->
+  <rect x="592" y="128" width="564" height="582" rx="24" fill="#F4F1EA" stroke="#0E0E10" stroke-width="3"/>
+  <text x="630" y="176" fill="#0E0E10" font-size="22" font-weight="700">100 Hz MPU-6050 Balance Compensation</text>
+  <rect x="630" y="206" width="488" height="220" rx="18" fill="#0E0E10"/>
+  <line x1="658" y1="316" x2="1090" y2="316" stroke="#363640" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <path d="M 658 316 Q 710 250, 760 316 T 860 316 T 960 302 T 1086 316" fill="none" stroke="#C6FF3D" stroke-width="4"/>
+  <path d="M 658 316 Q 710 358, 760 316 T 860 316 T 960 328 T 1086 316" fill="none" stroke="#9B6BFF" stroke-width="4"/>
+  <text x="662" y="236" fill="#C6FF3D" font-size="13" font-weight="700">PITCH CORRECTION (DEG)</text>
+  <text x="868" y="236" fill="#9B6BFF" font-size="13" font-weight="700">ANKLE ROLL TRIM (PWM)</text>
+
+  <!-- Specs Cards -->
+  <rect x="630" y="454" width="234" height="108" rx="16" fill="#FFFFFF" stroke="#0E0E10" stroke-width="2"/>
+  <text x="654" y="490" fill="#3B4BFF" font-size="13" font-weight="700">CONTROL LOOP</text>
+  <text x="654" y="532" fill="#0E0E10" font-size="30" font-weight="700">100 Hz (10ms)</text>
+
+  <rect x="884" y="454" width="234" height="108" rx="16" fill="#FFFFFF" stroke="#0E0E10" stroke-width="2"/>
+  <text x="908" y="490" fill="#0E0E10" font-size="13" font-weight="700">PWM DRIVER</text>
+  <text x="908" y="532" fill="#0E0E10" font-size="30" font-weight="700">PCA9685 I2C</text>
+
+  <rect x="630" y="582" width="488" height="96" rx="16" fill="#C6FF3D" stroke="#0E0E10" stroke-width="2"/>
+  <text x="656" y="620" fill="#0E0E10" font-size="18" font-weight="700">Autonomous Swing &amp; Stance Stabilization</text>
+  <text x="656" y="648" fill="#0E0E10" font-size="14">Synchronized FreeRTOS tasks eliminate servo jitter on transitions.</text>
+</svg>
