@@ -525,6 +525,7 @@
   gap: 8px;
   flex-wrap: wrap;
   margin-bottom: 16px;
+  padding-right: 84px;
 }
 
 .bento-tag {
@@ -535,19 +536,24 @@
   padding: 4px 12px;
   border-radius: var(--pill-radius);
   border: 1px solid var(--ink);
-  background: rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.25);
+  color: inherit;
 }
 
 .bento-title {
   font-size: clamp(26px, 3.2vw, 40px);
   line-height: 1.05;
   margin-bottom: 12px;
+  padding-right: 84px;
+  color: inherit;
 }
 
 .bento-desc {
   font-size: 16px;
   line-height: 1.5;
-  max-width: 540px;
+  max-width: 560px;
+  color: inherit;
+  opacity: 0.92;
 }
 
 .bento-bottom {
@@ -560,7 +566,20 @@
 .bento-stack {
   font-size: 13.5px;
   font-weight: 600;
+  opacity: 0.9;
   letter-spacing: var(--tracking-normal);
+  color: inherit;
+}
+
+.bento-accent-shape svg,
+.glow-card-icon svg {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
+.bento-accent-shape svg {
+  width: 32px;
+  height: 32px;
 }
 
 /* 7. APPROACH SECTION (LIME ACCENT SECTION) */
