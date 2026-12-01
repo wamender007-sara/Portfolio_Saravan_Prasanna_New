@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="1200" height="750" fill="#F4F1EA"/>
+  <rect x="44" y="34" width="1112" height="68" rx="18" fill="#0E0E10"/>
+  <text x="80" y="76" fill="#C6FF3D" font-size="24" font-weight="700">Gemini 1.5 Flash Triage &amp; Bilingual Code Patch Output</text>
+  <rect x="940" y="48" width="192" height="40" rx="20" fill="#3B4BFF"/>
+  <text x="1036" y="74" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">NODE.JS 24 RUNTIME</text>
+
+  <!-- Left Card -->
+  <rect x="44" y="128" width="540" height="582" rx="24" fill="#FFFFFF" stroke="#0E0E10" stroke-width="3"/>
+  <text x="80" y="176" fill="#0E0E10" font-size="22" font-weight="700">Deterministic Triage Pipeline</text>
+
+  <rect x="80" y="210" width="468" height="92" rx="16" fill="#FAF8F3" stroke="#0E0E10" stroke-width="2"/>
+  <text x="106" y="244" fill="#3B4BFF" font-size="14" font-weight="700">01 · PASSIVE NAVIGATION</text>
+  <text x="106" y="276" fill="#0E0E10" font-size="17" font-weight="600">TTFB, Core Web Vitals &amp; Console Exceptions</text>
+
+  <rect x="80" y="324" width="468" height="92" rx="16" fill="#FAF8F3" stroke="#0E0E10" stroke-width="2"/>
+  <text x="106" y="358" fill="#FF6B4A" font-size="14" font-weight="700">02 · NOISE FILTERING (92%)</text>
+  <text x="106" y="390" fill="#0E0E10" font-size="17" font-weight="600">JSON Schema Deduplication &amp; Scoring</text>
+
+  <rect x="80" y="438" width="468" height="92" rx="16" fill="#FAF8F3" stroke="#0E0E10" stroke-width="2"/>
+  <text x="106" y="472" fill="#0E0E10" font-size="14" font-weight="700">03 · BILINGUAL EXPLANATION</text>
+  <text x="106" y="504" fill="#0E0E10" font-size="17" font-weight="600">English &amp; Tamil Copy-Paste Fixes</text>
+
+  <rect x="80" y="556" width="468" height="118" rx="16" fill="#C6FF3D" stroke="#0E0E10" stroke-width="2"/>
+  <text x="106" y="602" fill="#0E0E10" font-size="22" font-weight="700">Rule 4 Human-in-the-Loop</text>
+  <text x="106" y="636" fill="#0E0E10" font-size="15">Operator review gate before external bug dispatch.</text>
+
+  <!-- Right Card -->
+  <rect x="612" y="128" width="544" height="582" rx="24" fill="#0E0E10"/>
+  <text x="648" y="176" fill="#37D6A3" font-size="22" font-weight="700">Generated Code Fix Diff</text>
+  <rect x="648" y="210" width="472" height="330" rx="16" fill="#181820" stroke="#2D2D38" stroke-width="1.5"/>
+  <text x="676" y="254" fill="#9A9AA6" font-size="14">// Root Cause: Missing accessible button name</text>
+  <text x="676" y="294" fill="#FF6B4A" font-size="15">- &lt;button onClick={openNav}&gt;&lt;Icon /&gt;&lt;/button&gt;</text>
+  <text x="676" y="334" fill="#C6FF3D" font-size="15">+ &lt;button aria-label="Open Navigation"</text>
+  <text x="676" y="364" fill="#C6FF3D" font-size="15">+         onClick={openNav}&gt;</text>
+  <text x="676" y="394" fill="#C6FF3D" font-size="15">+   &lt;Icon aria-hidden="true" /&gt;</text>
+  <text x="676" y="424" fill="#C6FF3D" font-size="15">+ &lt;/button&gt;</text>
+  <text x="676" y="484" fill="#37D6A3" font-size="14">Confidence: 0.94 · Evidence PNG Attached</text>
+
+  <rect x="648" y="566" width="472" height="108" rx="16" fill="#3B4BFF"/>
+  <text x="676" y="610" fill="#FFFFFF" font-size="22" font-weight="700">n8n + Fastify + Neon PostgreSQL</text>
+  <text x="676" y="642" fill="#D4DAFF" font-size="15">Live Operations Console at sitesentinel-plum.vercel.app</text>
+</svg>

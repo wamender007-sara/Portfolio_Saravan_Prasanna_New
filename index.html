@@ -310,14 +310,14 @@
 
         <!-- Filter Chips with Reflow -->
         <div class="filter-bar" role="toolbar" aria-label="Project Category Filter">
-          <button class="filter-chip active" data-filter="all">All Systems (8)</button>
+          <button class="filter-chip active" data-filter="all">All Systems (14)</button>
           <button class="filter-chip" data-filter="ai">AI &amp; Vision</button>
           <button class="filter-chip" data-filter="web">Web &amp; Mobile</button>
           <button class="filter-chip" data-filter="robotics">Embedded &amp; Robotics</button>
           <button class="filter-chip" data-filter="hackathon">Hackathons</button>
         </div>
 
-        <!-- 8 Bento Projects (All 7 New Resume Projects + KPR IGNITTRON'26 Robot) -->
+        <!-- All 14 Bento Projects (7 Balanced 12-Col Rows) -->
         <div class="bento-grid">
           <!-- 1. AI-Powered Voice Assistant Robot (Cobalt + Coral) -->
           <a href="projects/ai-voice-companion.html" class="bento-item bento-col-8" data-category="ai robotics" data-transition-color="var(--cobalt)" style="background-color:var(--cobalt); color:var(--paper);">
@@ -421,24 +421,7 @@
             </div>
           </a>
 
-          <!-- 7. Autonomous Biped Robot (Paper Soft + Coral) -->
-          <a href="projects/biped-robot.html" class="bento-item bento-col-4" data-category="robotics" data-transition-color="var(--violet)" style="background-color:var(--paper-soft); color:var(--ink);">
-            <div class="bento-accent-shape" style="background-color:var(--coral); color:var(--paper);">🤖</div>
-            <div>
-              <div class="bento-meta">
-                <span class="bento-tag">Robotics</span>
-                <span class="bento-tag">KPR IGNITTRON'26</span>
-              </div>
-              <h3 class="bento-title">Autonomous Biped Walking Robot</h3>
-              <p class="bento-desc">Presented at KPR IGNITTRON'26: custom two-legged robot with inverse kinematics and IMU servo balance.</p>
-            </div>
-            <div class="bento-bottom">
-              <span class="bento-stack">ESP32 · C++ · PCA9685 · MPU-6050</span>
-              <div class="bento-arrow-btn" aria-hidden="true">→</div>
-            </div>
-          </a>
-
-          <!-- 8. Smart Attendance & Emotion Analytics (Ink Soft + Lime) -->
+          <!-- 7. Smart Attendance & Emotion Analytics (Ink Soft + Lime) -->
           <a href="projects/attendance-emotion.html" class="bento-item bento-col-8" data-category="ai web" data-transition-color="var(--cobalt)" style="background-color:var(--ink-soft); color:var(--paper); border-color:var(--lime);">
             <div class="bento-accent-shape" style="background-color:var(--lime); color:var(--ink);">📊</div>
             <div>
@@ -451,6 +434,125 @@
             </div>
             <div class="bento-bottom">
               <span class="bento-stack">Python · OpenCV · Flask · SQLite · CNN · Chart.js</span>
+              <div class="bento-arrow-btn" aria-hidden="true">→</div>
+            </div>
+          </a>
+
+          <!-- 8. SiteSentinel (Cobalt + Lime) -->
+          <a href="projects/site-sentinel.html" class="bento-item bento-col-4" data-category="ai web" data-transition-color="var(--cobalt)" style="background-color:var(--cobalt); color:var(--paper);">
+            <div class="bento-accent-shape" style="background-color:var(--lime); color:var(--ink);">🔎</div>
+            <div>
+              <div class="bento-meta">
+                <span class="bento-tag">Autonomous SRE</span>
+                <span class="bento-tag" style="background:var(--ink); color:var(--lime);">Live Website ↗</span>
+              </div>
+              <h3 class="bento-title">SiteSentinel Web Sentry</h3>
+              <p class="bento-desc">Playwright &amp; axe-core headless SRE engine filtering 92% noise via Gemini 1.5 Flash triage and English/Tamil code patches.</p>
+            </div>
+            <div class="bento-bottom">
+              <span class="bento-stack">Next.js 15 · Playwright · Neon · n8n</span>
+              <div class="bento-arrow-btn" aria-hidden="true">→</div>
+            </div>
+          </a>
+
+          <!-- 9. PromptOptimizer (Violet + Coral) -->
+          <a href="projects/prompt-optimizer.html" class="bento-item bento-col-4" data-category="ai web" data-transition-color="var(--violet)" style="background-color:var(--violet); color:var(--paper);">
+            <div class="bento-accent-shape" style="background-color:var(--coral); color:var(--paper);">⚡</div>
+            <div>
+              <div class="bento-meta">
+                <span class="bento-tag">AI Compiler</span>
+                <span class="bento-tag" style="background:var(--ink); color:var(--lime);">Live Website ↗</span>
+              </div>
+              <h3 class="bento-title">PromptOptimizer Compiler</h3>
+              <p class="bento-desc">7-platform AI prompt compiler resolving directive conflicts and cutting bloat by up to 80% with dual online/offline engines.</p>
+            </div>
+            <div class="bento-bottom">
+              <span class="bento-stack">React 18 · TypeScript · Vite 6 · Express</span>
+              <div class="bento-arrow-btn" aria-hidden="true">→</div>
+            </div>
+          </a>
+
+          <!-- 10. Sentinexa / CivicLoop Intelligence (Mint + Violet) -->
+          <a href="projects/civic-intelligence.html" class="bento-item bento-col-8" data-category="ai web" data-transition-color="var(--mint)" style="background-color:var(--mint); color:var(--ink);">
+            <div class="bento-accent-shape" style="background-color:var(--violet); color:var(--paper);">🏛️</div>
+            <div>
+              <div class="bento-meta">
+                <span class="bento-tag">Civic Tech &amp; NLP</span>
+                <span class="bento-tag" style="background:var(--ink); color:var(--lime);">Live Website ↗</span>
+              </div>
+              <h3 class="bento-title">Sentinexa · CivicLoop Intelligence</h3>
+              <p class="bento-desc">Autonomous grievance routing &amp; semantic NLP deduplication clustering municipal complaints within 30m PostGIS zones for faster dispatch.</p>
+            </div>
+            <div class="bento-bottom">
+              <span class="bento-stack">Python · FastText · React · PostgreSQL · Leaflet</span>
+              <div class="bento-arrow-btn" aria-hidden="true">→</div>
+            </div>
+          </a>
+
+          <!-- 11. Autonomous Biped Robot (Paper Soft + Coral) -->
+          <a href="projects/biped-robot.html" class="bento-item bento-col-6" data-category="robotics" data-transition-color="var(--violet)" style="background-color:var(--paper-soft); color:var(--ink);">
+            <div class="bento-accent-shape" style="background-color:var(--coral); color:var(--paper);">🤖</div>
+            <div>
+              <div class="bento-meta">
+                <span class="bento-tag">Robotics</span>
+                <span class="bento-tag">KPR IGNITTRON'26</span>
+              </div>
+              <h3 class="bento-title">Autonomous Biped Walking Robot</h3>
+              <p class="bento-desc">Presented at KPR IGNITTRON'26: custom two-legged robot featuring geometric inverse kinematics and real-time 100 Hz MPU-6050 IMU servo balance.</p>
+            </div>
+            <div class="bento-bottom">
+              <span class="bento-stack">ESP32 · C++ · PCA9685 · MPU-6050</span>
+              <div class="bento-arrow-btn" aria-hidden="true">→</div>
+            </div>
+          </a>
+
+          <!-- 12. Jarvis Iron Man Helmet MK-V (Amber + Ink) -->
+          <a href="projects/iron-man-helmet.html" class="bento-item bento-col-6" data-category="robotics" data-transition-color="var(--amber)" style="background-color:var(--amber); color:var(--ink);">
+            <div class="bento-accent-shape" style="background-color:var(--ink); color:var(--amber);">🪖</div>
+            <div>
+              <div class="bento-meta">
+                <span class="bento-tag">Robotics</span>
+                <span class="bento-tag">Wearable Mechatronics</span>
+              </div>
+              <h3 class="bento-title">Voice-Activated Iron Man Helmet MK-V</h3>
+              <p class="bento-desc">Wearable motorized helmet engineered with twin 4-bar linkage MG90S servos, offline edge phonetic voice triggers, and glowing LED HUD optics.</p>
+            </div>
+            <div class="bento-bottom">
+              <span class="bento-stack">Arduino Nano · C++ · MG90S Servos · Voice DSP</span>
+              <div class="bento-arrow-btn" aria-hidden="true">→</div>
+            </div>
+          </a>
+
+          <!-- 13. Apex F1 Telemetry RC Car (Ink Soft + Mint) -->
+          <a href="projects/f1-rc-car.html" class="bento-item bento-col-6" data-category="robotics" data-transition-color="var(--coral)" style="background-color:var(--ink-soft); color:var(--paper); border-color:var(--coral);">
+            <div class="bento-accent-shape" style="background-color:var(--coral); color:var(--paper);">🏎️</div>
+            <div>
+              <div class="bento-meta">
+                <span class="bento-tag" style="background:var(--coral); color:var(--ink);">RF Telemetry</span>
+                <span class="bento-tag">RC Engineering</span>
+              </div>
+              <h3 class="bento-title">Apex F1 Telemetry RC Car</h3>
+              <p class="bento-desc">42 km/h scale racer built with 2.4GHz NRF24L01+ RF communication, sub-15ms packet link, and real-time 6-axis IMU gyro yaw stabilization.</p>
+            </div>
+            <div class="bento-bottom">
+              <span class="bento-stack">ESP32 · NRF24L01+ · MPU-6050 · C++</span>
+              <div class="bento-arrow-btn" aria-hidden="true">→</div>
+            </div>
+          </a>
+
+          <!-- 14. JK Digital Marketing Web Platform (Coral + Lime) -->
+          <a href="projects/jk-digital-marketing.html" class="bento-item bento-col-6" data-category="web" data-transition-color="var(--coral)" style="background-color:var(--coral); color:var(--paper);">
+            <div class="bento-accent-shape" style="background-color:var(--lime); color:var(--ink);">🌐</div>
+            <div>
+              <div class="bento-meta">
+                <span class="bento-tag">Brand Web Platform</span>
+                <span class="bento-tag" style="background:var(--ink); color:var(--lime);">Live Website ↗</span>
+              </div>
+              <h3 class="bento-title">JK Digital Marketing Agency Web</h3>
+              <p class="bento-desc">Responsive multi-page agency platform in Tailwind CSS featuring brand motion, SEO metadata, interactive FAQs, and WhatsApp lead funnels.</p>
+            </div>
+            <div class="bento-bottom">
+              <span class="bento-stack">HTML5 · Tailwind CSS · Animations · Vercel</span>
               <div class="bento-arrow-btn" aria-hidden="true">→</div>
             </div>
           </a>
@@ -551,7 +653,7 @@
           <ul class="footer-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About & Story</a></li>
-            <li><a href="#projects">All 8 Projects</a></li>
+            <li><a href="#projects">All 14 Projects</a></li>
             <li><a href="#approach">Engineering Approach</a></li>
             <li><a href="contact.html">Get in Touch</a></li>
           </ul>

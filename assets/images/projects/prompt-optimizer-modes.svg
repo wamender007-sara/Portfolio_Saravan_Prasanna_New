@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="1200" height="750" fill="#F4F1EA"/>
+  <rect x="44" y="34" width="1112" height="68" rx="18" fill="#0E0E10"/>
+  <text x="80" y="76" fill="#F4F1EA" font-size="24" font-weight="700">PromptOptimizer · 6 Tunable Modes &amp; Token Budget Economics</text>
+  <rect x="920" y="48" width="212" height="40" rx="20" fill="#37D6A3"/>
+  <text x="1026" y="74" text-anchor="middle" fill="#0E0E10" font-size="15" font-weight="700">VERCEL DEPLOYED</text>
+
+  <!-- 6 Mode Grid -->
+  <rect x="44" y="132" width="352" height="184" rx="22" fill="#FFFFFF" stroke="#0E0E10" stroke-width="2.5"/>
+  <text x="72" y="176" fill="#9B6BFF" font-size="14" font-weight="700">MODE 01</text>
+  <text x="72" y="216" fill="#0E0E10" font-size="24" font-weight="700">Production Balanced</text>
+  <text x="72" y="256" fill="#5A5A62" font-size="15">Preserves constraints with crisp clarity</text>
+
+  <rect x="424" y="132" width="352" height="184" rx="22" fill="#C6FF3D" stroke="#0E0E10" stroke-width="2.5"/>
+  <text x="452" y="176" fill="#0E0E10" font-size="14" font-weight="700">MODE 02</text>
+  <text x="452" y="216" fill="#0E0E10" font-size="24" font-weight="700">Ultra Distilled</text>
+  <text x="452" y="256" fill="#0E0E10" font-size="15">60%–80% dense token savings</text>
+
+  <rect x="804" y="132" width="352" height="184" rx="22" fill="#FFFFFF" stroke="#0E0E10" stroke-width="2.5"/>
+  <text x="832" y="176" fill="#3B4BFF" font-size="14" font-weight="700">MODE 03</text>
+  <text x="832" y="216" fill="#0E0E10" font-size="24" font-weight="700">Structured XML</text>
+  <text x="832" y="256" fill="#5A5A62" font-size="15">Strict semantic boundary tags</text>
+
+  <rect x="44" y="340" width="352" height="184" rx="22" fill="#FFFFFF" stroke="#0E0E10" stroke-width="2.5"/>
+  <text x="72" y="384" fill="#FF6B4A" font-size="14" font-weight="700">MODE 04</text>
+  <text x="72" y="424" fill="#0E0E10" font-size="24" font-weight="700">Claude / Gemini Schema</text>
+  <text x="72" y="464" fill="#5A5A62" font-size="15">Model-specific instruction tuning</text>
+
+  <rect x="424" y="340" width="352" height="184" rx="22" fill="#FFFFFF" stroke="#0E0E10" stroke-width="2.5"/>
+  <text x="452" y="384" fill="#0E0E10" font-size="14" font-weight="700">MODE 05</text>
+  <text x="452" y="424" fill="#0E0E10" font-size="24" font-weight="700">ChatGPT + Markdown</text>
+  <text x="452" y="464" fill="#5A5A62" font-size="15">Compact markdown specification tables</text>
+
+  <rect x="804" y="340" width="352" height="184" rx="22" fill="#FFFFFF" stroke="#0E0E10" stroke-width="2.5"/>
+  <text x="832" y="384" fill="#37D6A3" font-size="14" font-weight="700">MODE 06</text>
+  <text x="832" y="424" fill="#0E0E10" font-size="24" font-weight="700">Cursor IDE Rules</text>
+  <text x="832" y="464" fill="#5A5A62" font-size="15">.cursorrules codebase guardrails</text>
+
+  <!-- Bottom Meter Bar -->
+  <rect x="44" y="550" width="1112" height="160" rx="24" fill="#0E0E10"/>
+  <text x="80" y="598" fill="#F4F1EA" font-size="20" font-weight="700">Live Token Compression Meter (4,200 -&gt; 860 Tokens)</text>
+  <rect x="80" y="624" width="1040" height="28" rx="14" fill="#23232D"/>
+  <rect x="80" y="624" width="220" height="28" rx="14" fill="#C6FF3D"/>
+  <text x="80" y="682" fill="#9A9AA6" font-size="14">Client compiler.ts runs standalone offline with instant cost feedback</text>
+</svg>

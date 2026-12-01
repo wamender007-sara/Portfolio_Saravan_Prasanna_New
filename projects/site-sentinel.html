@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>SiteSentinel — Autonomous Web Quality &amp; Reliability Sentry | Saravan Prasanna</title>
+  <meta name="description" content="Autonomous SRE web sentry powered by Playwright, axe-core, Next.js 15, and Gemini 1.5 Flash for passive DOM, accessibility, and runtime triage.">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/project.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+</head>
+<body style="background-color:var(--paper);">
+
+  <div id="rainbow-progress" aria-hidden="true"></div>
+  <div class="custom-cursor-dot" aria-hidden="true"></div>
+  <div class="custom-cursor-ring" aria-hidden="true"></div>
+  <div id="page-transition-curtain" aria-hidden="true"></div>
+
+  <!-- Sticky Pill Nav -->
+  <div class="site-nav-wrapper">
+    <nav class="site-nav" aria-label="Primary Navigation">
+      <a href="../index.html" class="nav-brand" title="Home">
+        <img src="../assets/images/saravan_portrait_hd.jpg" alt="Saravan Prasanna portrait" class="nav-brand-avatar" width="28" height="28">
+        <span>SARAVAN</span>
+      </a>
+
+      <ul class="nav-links-desktop">
+        <li><a href="../index.html" class="nav-link">Home</a></li>
+        <li><a href="../about.html" class="nav-link">About</a></li>
+        <li><a href="../index.html#projects" class="nav-link active">Projects</a></li>
+        <li><a href="../contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="../assets/Saravan_Prasanna_Resume.pdf" target="_blank" download class="btn-pill btn-pill-primary btn-resume-hide-mobile">Resume PDF</a>
+        <button class="menu-toggle-btn" aria-label="Open Mobile Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Full-Bleed Color Hero (Cobalt + Lime) -->
+    <header class="project-hero" style="background-color:var(--cobalt); color:var(--paper);">
+      <div class="container">
+        <a href="../index.html#projects" class="project-back-link" style="color:var(--ink);">← Return to All Projects</a>
+        <h1 class="project-hero-title">Site<em class="serif-accent" style="color:var(--lime);">Sentinel</em> — Web Sentry</h1>
+        <p class="project-hero-tagline">
+          Autonomous site reliability sentinel mimicking human browsing to passively surface software flaws, WCAG 2.1 AA accessibility regressions, and runtime console errors.
+        </p>
+
+        <div class="project-hero-actions">
+          <a href="https://sitesentinel-plum.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-chunky btn-chunky-lime" data-magnetic>
+            <span>Open Live Project</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </a>
+          <a href="https://github.com/wamender007-sara/sitesentinel" target="_blank" rel="noopener noreferrer" class="btn-chunky" style="background:var(--ink); color:var(--paper);" data-magnetic>
+            <span>View Source on GitHub</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </a>
+        </div>
+
+        <!-- Meta Row -->
+        <div class="project-meta-grid">
+          <div>
+            <div class="meta-col-label">Role</div>
+            <div class="meta-col-val">Full-Stack &amp; AI SRE Architect</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Tech Stack</div>
+            <div class="meta-col-val">Next.js 15 · TypeScript · Playwright · Gemini 1.5 Flash</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Backend &amp; Automation</div>
+            <div class="meta-col-val">Fastify · PostgreSQL (Neon) · n8n · axe-core</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Status</div>
+            <div class="meta-col-val" style="color:var(--cobalt);">Live on Vercel</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Narrative Section -->
+    <section class="project-narrative-section">
+      <div class="container narrative-grid">
+        <div class="narrative-card">
+          <span class="narrative-badge" style="background:rgba(255,107,74,0.2); color:var(--coral);">The Problem</span>
+          <h3 style="margin-top:14px;">Silent Regressions &amp; Aggressive Crawlers</h3>
+          <p>
+            Shipping web updates frequently leaves broken console scripts, accessibility violations, or TTFB spikes unnoticed across deep routes, while naive scanners trigger noisy false positives or hammer hosts without guardrails.
+          </p>
+          <p>
+            Engineering teams need deterministic verification, screenshot proof, and concise fix diffs—never unverified spam.
+          </p>
+        </div>
+
+        <div class="narrative-card">
+          <span class="narrative-badge" style="background:rgba(198,255,61,0.3); color:#3d6100;">The Sentinel Solution</span>
+          <h3 style="margin-top:14px;">Ethical Playwright Engine + Gemini Triage</h3>
+          <p>
+            Built a sandboxed Playwright + axe-core + Chromium engine on Node.js 24 enforcing 7 operational rules including read-only requests, robots.txt adherence, host allowlisting, and &ge;2,000ms pacing.
+          </p>
+          <p>
+            Structured Gemini 1.5 Flash JSON schemas filter 92% transient noise, output confidence scores (&ge;0.70), and provide localized English &amp; Tamil copy-paste code patches with Human-in-the-Loop approval.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Diagram Flow -->
+    <section class="section-ink section-overlap how-it-works-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="color:var(--lime); font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px;">Audit Pipeline</div>
+            <h2>Ethical <em class="serif-accent" style="color:var(--lime);">Sentry</em> Workflow</h2>
+          </div>
+          <p style="color:var(--ink-subtle); max-width:440px;">From sandboxed browser observation to verified patch dispatch.</p>
+        </div>
+
+        <div class="diagram-container">
+          <div class="flow-diagram-grid">
+            <div class="flow-node">
+              <div class="flow-node-step">Step 01</div>
+              <h4>Headless DOM Inspection</h4>
+              <p>Playwright &amp; axe-core inspect Web Vitals, TTFB, console errors, and WCAG 2.1 AA trees.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 02</div>
+              <h4>Noise Deduplication</h4>
+              <p>Schema validation strips transient flakiness to surface reproducible defects only.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 03</div>
+              <h4>Gemini 1.5 Patch Diff</h4>
+              <p>Synthesizes root-cause diagnoses, confidence scores, and English/Tamil code diffs.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 04</div>
+              <h4>n8n &amp; Operator Gate</h4>
+              <p>Next.js 15 console + Neon PostgreSQL queue alerts via n8n &amp; SMTP upon approval.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="project-gallery-section section-overlap">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="color:var(--cobalt); font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px;">Visual Documentation</div>
+            <h2>Sentry <em class="serif-accent" style="color:var(--coral);">Console</em></h2>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="../assets/images/projects/site-sentinel-audit.svg" alt="SiteSentinel audit dashboard showing 92% noise reduction, confidence score, and WCAG 2.1 AA guardrail report" width="640" height="400" loading="lazy">
+            </div>
+            <div class="gallery-caption">Fig 1.0 — Headless Playwright + axe-core inspection console enforcing ethical guardrails.</div>
+          </div>
+
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="../assets/images/projects/site-sentinel-triage.svg" alt="Gemini 1.5 Flash bilingual triage pipeline and code patch diff view" width="640" height="400" loading="lazy">
+            </div>
+            <div class="gallery-caption">Fig 1.1 — Deterministic triage flow producing confidence-scored patches for Rule 4 approval.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Outcomes Section -->
+    <section class="project-outcomes-section section-overlap">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px; color:var(--cobalt);">System Benchmarks</div>
+            <h2>Measured <em class="serif-accent" style="color:var(--cobalt);">Reliability</em></h2>
+          </div>
+        </div>
+
+        <div class="outcomes-grid">
+          <div class="outcome-card">
+            <div class="outcome-stat">92%</div>
+            <h4>Transient Noise Filtered</h4>
+            <p>Structured Gemini JSON triage suppresses transient flakiness to highlight true regressions.</p>
+          </div>
+
+          <div class="outcome-card">
+            <div class="outcome-stat">7 Rules</div>
+            <h4>Ethical Guardrails</h4>
+            <p>Read-only execution, robots.txt adherence, &ge;2,000ms rate limits, and human approval gate.</p>
+          </div>
+
+          <div class="outcome-card">
+            <div class="outcome-stat">EN + TA</div>
+            <h4>Bilingual Patch Diffs</h4>
+            <p>Generates actionable English and Tamil root-cause explanations with DOM evidence.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Navigation -->
+    <nav class="next-project-nav section-overlap" aria-label="Next Project">
+      <div class="container next-nav-inner">
+        <div>
+          <span style="font-size:13px; text-transform:uppercase; letter-spacing:var(--tracking-caps); color:var(--ink-subtle);">Up Next</span>
+          <h3 style="font-size:28px; margin-top:6px;">PromptOptimizer — Multi-Platform Prompt Compiler</h3>
+        </div>
+        <a href="prompt-optimizer.html" class="next-nav-card" data-transition-color="var(--violet)">
+          <span>Explore System</span>
+          <span style="font-size:20px;">→</span>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/project-diagrams.js"></script>
+</body>
+</html>

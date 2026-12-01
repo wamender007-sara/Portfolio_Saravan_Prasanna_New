@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="1200" height="750" fill="#0E0E10"/>
+  <rect x="44" y="34" width="1112" height="68" rx="18" fill="#9B6BFF"/>
+  <text x="80" y="76" fill="#F4F1EA" font-size="24" font-weight="700">PromptOptimizer · 7-Platform Multi-AI Prompt Compiler</text>
+  <rect x="920" y="48" width="212" height="40" rx="20" fill="#0E0E10"/>
+  <text x="1026" y="74" text-anchor="middle" fill="#C6FF3D" font-size="15" font-weight="700">UP TO 80% SAVINGS</text>
+
+  <!-- 7 AI Sources Column -->
+  <rect x="44" y="128" width="380" height="582" rx="24" fill="#181820" stroke="#2D2D38" stroke-width="2"/>
+  <text x="76" y="176" fill="#C6FF3D" font-size="20" font-weight="700">7 Source Directives Ingested</text>
+  <rect x="76" y="206" width="316" height="54" rx="12" fill="#23232D"/><text x="100" y="239" fill="#FFFFFF" font-size="16" font-weight="600">01 · ChatGPT System Rules</text>
+  <rect x="76" y="274" width="316" height="54" rx="12" fill="#23232D"/><text x="100" y="307" fill="#FFFFFF" font-size="16" font-weight="600">02 · Claude XML Contracts</text>
+  <rect x="76" y="342" width="316" height="54" rx="12" fill="#23232D"/><text x="100" y="375" fill="#FFFFFF" font-size="16" font-weight="600">03 · Gemini Structured Schema</text>
+  <rect x="76" y="410" width="316" height="54" rx="12" fill="#23232D"/><text x="100" y="443" fill="#FFFFFF" font-size="16" font-weight="600">04 · Cursor .cursorrules</text>
+  <rect x="76" y="478" width="316" height="54" rx="12" fill="#23232D"/><text x="100" y="511" fill="#FFFFFF" font-size="16" font-weight="600">05 · DeepSeek Reasoning</text>
+  <rect x="76" y="546" width="316" height="54" rx="12" fill="#23232D"/><text x="100" y="579" fill="#FFFFFF" font-size="16" font-weight="600">06 · Perplexity Citations</text>
+  <rect x="76" y="614" width="316" height="54" rx="12" fill="#23232D"/><text x="100" y="647" fill="#FFFFFF" font-size="16" font-weight="600">07 · Custom AI Rules</text>
+
+  <!-- Compiler Core Column -->
+  <rect x="452" y="128" width="704" height="582" rx="24" fill="#F4F1EA" stroke="#0E0E10" stroke-width="3"/>
+  <text x="488" y="176" fill="#0E0E10" font-size="22" font-weight="700">Deterministic Arbitration &amp; Token Compression</text>
+
+  <rect x="488" y="210" width="632" height="114" rx="16" fill="#FFFFFF" stroke="#0E0E10" stroke-width="2"/>
+  <text x="514" y="246" fill="#3B4BFF" font-size="14" font-weight="700">9 REGEX FLUFF-PURGING RULES</text>
+  <text x="514" y="280" fill="#0E0E10" font-size="18" font-weight="700">Strips Boilerplate &amp; Polite Filler Automatically</text>
+  <text x="514" y="306" fill="#5A5A62" font-size="14">Per-keystroke INR cost estimator + color-tiered budget bar</text>
+
+  <rect x="488" y="346" width="632" height="114" rx="16" fill="#FFFFFF" stroke="#0E0E10" stroke-width="2"/>
+  <text x="514" y="382" fill="#FF6B4A" font-size="14" font-weight="700">CONFLICT ARBITRATION ENGINE</text>
+  <text x="514" y="416" fill="#0E0E10" font-size="18" font-weight="700">Strictest Rule · Hybrid Compromise · Schema Harmonizer</text>
+  <text x="514" y="442" fill="#5A5A62" font-size="14">Resolves contradictory directives across multi-model setups</text>
+
+  <rect x="488" y="484" width="632" height="188" rx="18" fill="#0E0E10"/>
+  <text x="518" y="532" fill="#C6FF3D" font-size="40" font-weight="700">Dual Online / Offline Compiler</text>
+  <text x="518" y="572" fill="#F4F1EA" font-size="16">React 18 · TypeScript · Vite 6 · Tailwind v4 · Express API</text>
+  <text x="518" y="610" fill="#9A9AA6" font-size="14">Includes zero-dependency offline engine (compiler.ts) &amp; 6 tuning modes.</text>
+</svg>

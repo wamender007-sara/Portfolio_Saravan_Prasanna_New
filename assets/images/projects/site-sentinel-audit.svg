@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="1200" height="750" fill="#0E0E10"/>
+  <rect x="44" y="34" width="1112" height="68" rx="18" fill="#181820" stroke="#3B4BFF" stroke-width="2.5"/>
+  <circle cx="84" cy="68" r="14" fill="#3B4BFF"/>
+  <text x="114" y="75" fill="#F4F1EA" font-size="24" font-weight="700">SiteSentinel · Autonomous Headless SRE &amp; WCAG 2.1 AA Engine</text>
+  <rect x="920" y="48" width="212" height="40" rx="20" fill="#C6FF3D"/>
+  <text x="1026" y="74" text-anchor="middle" fill="#0E0E10" font-size="15" font-weight="700">PLAYWRIGHT + AXE</text>
+
+  <!-- 3 Telemetry Boxes -->
+  <rect x="44" y="128" width="352" height="148" rx="22" fill="#3B4BFF"/>
+  <text x="76" y="168" fill="#C6FF3D" font-size="14" font-weight="700">NOISE REDUCTION</text>
+  <text x="76" y="232" fill="#FFFFFF" font-size="54" font-weight="700">92%</text>
+
+  <rect x="424" y="128" width="352" height="148" rx="22" fill="#181820" stroke="#37D6A3" stroke-width="2.5"/>
+  <text x="456" y="168" fill="#37D6A3" font-size="14" font-weight="700">CONFIDENCE THRESHOLD</text>
+  <text x="456" y="232" fill="#FFFFFF" font-size="54" font-weight="700">&ge; 0.70</text>
+
+  <rect x="804" y="128" width="352" height="148" rx="22" fill="#C6FF3D"/>
+  <text x="836" y="168" fill="#0E0E10" font-size="14" font-weight="700">ETHICAL RATE LIMIT</text>
+  <text x="836" y="232" fill="#0E0E10" font-size="52" font-weight="700">&ge; 2,000ms</text>
+
+  <!-- Audit Findings List -->
+  <rect x="44" y="304" width="1112" height="406" rx="24" fill="#181820" stroke="#2D2D38" stroke-width="2"/>
+  <text x="80" y="352" fill="#F4F1EA" font-size="22" font-weight="700">Sandboxed Chromium DOM Audit &amp; Guardrail Report</text>
+
+  <rect x="80" y="382" width="1040" height="82" rx="16" fill="#231818" stroke="#FF6B4A" stroke-width="2"/>
+  <text x="112" y="418" fill="#FF6B4A" font-size="15" font-weight="700">WCAG 2.1 AA CONTRAST &amp; ARIA AUDIT (axe-core)</text>
+  <text x="112" y="446" fill="#E2DFD7" font-size="15">Verifiable DOM node capture + localized English &amp; Tamil patch diff</text>
+  <rect x="940" y="404" width="154" height="36" rx="18" fill="#FF6B4A"/>
+  <text x="1017" y="427" text-anchor="middle" fill="#0E0E10" font-size="13" font-weight="700">PATCH READY</text>
+
+  <rect x="80" y="484" width="1040" height="82" rx="16" fill="#141C2E" stroke="#3B4BFF" stroke-width="2"/>
+  <text x="112" y="520" fill="#C6FF3D" font-size="15" font-weight="700">7 RULES OF ENGAGEMENT · HUMAN-IN-THE-LOOP</text>
+  <text x="112" y="548" fill="#E2DFD7" font-size="15">Read-only requests · robots.txt compliance · host allowlisting · screenshot proof</text>
+  <rect x="940" y="506" width="154" height="36" rx="18" fill="#37D6A3"/>
+  <text x="1017" y="529" text-anchor="middle" fill="#0E0E10" font-size="13" font-weight="700">VERIFIED SAFE</text>
+
+  <rect x="80" y="586" width="1040" height="82" rx="16" fill="#121216" stroke="#2D2D38" stroke-width="1.5"/>
+  <text x="112" y="622" fill="#9B6BFF" font-size="15" font-weight="700">NEXT.JS 15 + FASTIFY + POSTGRESQL (NEON) + N8N</text>
+  <text x="112" y="650" fill="#B5B5C0" font-size="15">Structured Gemini 1.5 Flash root-cause JSON triage with Gmail SMTP alert dispatch</text>
+</svg>
