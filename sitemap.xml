@@ -16,6 +16,21 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://saravanprasanna.vercel.app/projects/routine-craft.html</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://saravanprasanna.vercel.app/projects/learnpath.html</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://saravanprasanna.vercel.app/projects/resume-ai.html</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://saravanprasanna.vercel.app/projects/biped-robot.html</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>

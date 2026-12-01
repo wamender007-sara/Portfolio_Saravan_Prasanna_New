@@ -62,19 +62,19 @@
         <div class="project-meta-grid">
           <div>
             <div class="meta-col-label">Role</div>
-            <div class="meta-col-val">Embedded AI Engineer</div>
+            <div class="meta-col-val">Embedded AI Developer</div>
           </div>
           <div>
             <div class="meta-col-label">Tech Stack</div>
-            <div class="meta-col-val">ESP32 · Groq API · I2S · Flask · Tavily</div>
+            <div class="meta-col-val">ESP32 · I2S · Flask · Groq (Llama 3.3 70B) · Tavily</div>
           </div>
           <div>
             <div class="meta-col-label">Timeline</div>
-            <div class="meta-col-val">2026 · Working Device</div>
+            <div class="meta-col-val">2026 · Working Hardware Build</div>
           </div>
           <div>
-            <div class="meta-col-label">Latency Benchmark</div>
-            <div class="meta-col-val" style="color:var(--coral);">&lt; 850ms Voice Roundtrip</div>
+            <div class="meta-col-label">Key Engineering</div>
+            <div class="meta-col-val" style="color:var(--cobalt);">RAM, I2S Clock &amp; Display Isolation</div>
           </div>
         </div>
       </div>
@@ -137,7 +137,7 @@
             <div class="flow-node">
               <div class="flow-node-step">03. INFERENCE</div>
               <h4>Groq 70B + Tavily</h4>
-              <p>Llama 3.3 70B synthesizes answer in &lt;280ms, fetching real-time facts via Tavily.</p>
+              <p>Llama 3.3 70B synthesizes conversational replies augmented with live Tavily web search.</p>
             </div>
             <div class="flow-arrow">→</div>
 
@@ -191,21 +191,21 @@
 
         <div class="outcomes-grid">
           <div class="outcome-card" style="background:var(--paper); color:var(--ink);">
-            <div class="outcome-stat" style="color:var(--coral);">&lt; 850ms</div>
-            <h4>End-to-End Latency</h4>
-            <p>From the moment speech stops until the first acoustic syllable plays from the speaker.</p>
+            <div class="outcome-stat" style="color:var(--coral);">Dual-Core</div>
+            <h4>I2S &amp; OLED Isolation</h4>
+            <p>Resolved RAM bottlenecks, I2S clock jitter, and OLED display-interference on ESP32 silicon.</p>
           </div>
 
           <div class="outcome-card" style="background:var(--paper); color:var(--ink);">
-            <div class="outcome-stat" style="color:var(--cobalt);">0 Drops</div>
-            <h4>Buffer Reliability</h4>
-            <p>Eliminated DMA underruns through dual-core task pinned execution on ESP32 Core 0 & 1.</p>
+            <div class="outcome-stat" style="color:var(--cobalt);">Llama 3.3</div>
+            <h4>70B + Live Web Search</h4>
+            <p>Flask speech-to-text gateway pairs Groq LLM reasoning with real-time Tavily web grounding.</p>
           </div>
 
           <div class="outcome-card" style="background:var(--paper); color:var(--ink);">
-            <div class="outcome-stat" style="color:var(--ink);">100%</div>
-            <h4>Live Web Awareness</h4>
-            <p>Tavily API augmentation delivers current weather, news, and technical lookups.</p>
+            <div class="outcome-stat" style="color:var(--ink);">Hands-Free</div>
+            <h4>Reactive Companion</h4>
+            <p>Seamless WiFi audio capture, playback, and expressive OLED face responses.</p>
           </div>
         </div>
       </div>
@@ -216,9 +216,9 @@
       <div class="container next-nav-inner">
         <div>
           <span style="font-size:13px; text-transform:uppercase; letter-spacing:var(--tracking-caps); color:var(--ink-subtle);">Up Next</span>
-          <h3 style="font-size:28px; margin-top:6px;">SmartBus 360 — Rural Transit</h3>
+          <h3 style="font-size:28px; margin-top:6px;">RoutineCraft — Study Planner (Android)</h3>
         </div>
-        <a href="rural-bus-tracking.html" class="next-nav-card" data-transition-color="var(--lime)">
+        <a href="routine-craft.html" class="next-nav-card" data-transition-color="var(--violet)">
           <span>Explore System</span>
           <span style="font-size:20px;">→</span>
         </a>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>ResumeAI — Client-Side Resume Analyzer & Career Coach | Saravan Prasanna</title>
+  <meta name="description" content="Privacy-first resume analyzer parsing PDF/DOCX/TXT in browser with Gemini ATS scoring, STAR bullets, and campus placement adoption.">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/project.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+</head>
+<body style="background-color:var(--paper);">
+
+  <div id="rainbow-progress" aria-hidden="true"></div>
+  <div class="custom-cursor-dot" aria-hidden="true"></div>
+  <div class="custom-cursor-ring" aria-hidden="true"></div>
+  <div id="page-transition-curtain" aria-hidden="true"></div>
+
+  <!-- Sticky Pill Nav -->
+  <div class="site-nav-wrapper">
+    <nav class="site-nav" aria-label="Primary Navigation">
+      <a href="../index.html" class="nav-brand" title="Home">
+        <img src="../assets/images/saravan_profile.png" alt="Saravan Prasanna portrait" class="nav-brand-avatar" width="28" height="28">
+        <span>SARAVAN</span>
+      </a>
+
+      <ul class="nav-links-desktop">
+        <li><a href="../index.html" class="nav-link">Home</a></li>
+        <li><a href="../about.html" class="nav-link">About</a></li>
+        <li><a href="../index.html#projects" class="nav-link active">Projects</a></li>
+        <li><a href="../contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="../assets/Saravan_Prasanna_Resume.pdf" target="_blank" download class="btn-pill btn-pill-primary btn-resume-hide-mobile">Resume PDF</a>
+        <button class="menu-toggle-btn" aria-label="Open Mobile Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Full-Bleed Color Hero (Amber + Ink) -->
+    <header class="project-hero" style="background-color:var(--amber); color:var(--ink);">
+      <div class="container">
+        <a href="../index.html#projects" class="project-back-link" style="color:var(--ink);">← Return to All Projects</a>
+        <h1 class="project-hero-title">Resume<em class="serif-accent" style="color:var(--cobalt);">AI</em> — Career Coach</h1>
+        <p class="project-hero-tagline">
+          Privacy-first browser tool parsing PDF, DOCX, and TXT resumes locally—delivering Gemini-powered ATS scoring, keyword gap checks, STAR bullets, and interview prep.
+        </p>
+
+        <!-- Meta Row -->
+        <div class="project-meta-grid">
+          <div>
+            <div class="meta-col-label">Role</div>
+            <div class="meta-col-val">Creator &amp; AI Systems Builder</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Tech Stack</div>
+            <div class="meta-col-val">JavaScript · Gemini APIs · PDF.js</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Privacy Model</div>
+            <div class="meta-col-val">100% Client-Side File Parsing</div>
+          </div>
+          <div>
+            <div class="meta-col-label">Real Adoption</div>
+            <div class="meta-col-val" style="color:var(--cobalt);">V S B College Senior Placement Prep</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Problem & Approach Section -->
+    <section class="project-narrative-section">
+      <div class="container narrative-grid">
+        <div class="narrative-card">
+          <span class="narrative-badge" style="background:rgba(255,107,74,0.2); color:var(--coral);">The Problem</span>
+          <h3 style="margin-top:14px;">Slow Feedback &amp; Server File Uploads</h3>
+          <p>
+            Graduating students preparing for campus placements often upload sensitive personal resumes to opaque third-party SaaS portals just to check formatting, keyword alignment, or practice interview questions.
+          </p>
+          <p>
+            Additionally, unreliable campus Wi-Fi breaks heavy backend analysis workflows mid-session.
+          </p>
+        </div>
+
+        <div class="narrative-card">
+          <span class="narrative-badge" style="background:rgba(255,176,32,0.3); color:#825300;">The Client-Side Solution</span>
+          <h3 style="margin-top:14px;">Browser Parsing + Resilient Gemini Co-Pilot</h3>
+          <p>
+            Engineered document extraction for PDF (via PDF.js), DOCX, and TXT files completely inside the user's browser without transmitting raw resume binaries to a custom storage server.
+          </p>
+          <p>
+            Paired local extraction with Gemini APIs to compute ATS scores, surface missing skills, rewrite rough bullets into STAR format, and generate tailored interview questions with offline-friendly fallback handling.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Diagram Section -->
+    <section class="section-ink section-overlap how-it-works-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="color:var(--amber); font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px;">Client-Side Pipeline</div>
+            <h2>Privacy-First <em class="serif-accent" style="color:var(--amber);">Analysis</em> Flow</h2>
+          </div>
+          <p style="color:var(--ink-subtle); max-width:440px;">From local document parsing to actionable STAR bullet coaching.</p>
+        </div>
+
+        <div class="diagram-container">
+          <div class="flow-diagram-grid">
+            <div class="flow-node">
+              <div class="flow-node-step">Step 01</div>
+              <h4>Client-Side Parsing</h4>
+              <p>PDF.js and browser parsers extract structured resume text from PDF, DOCX, and TXT locally.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 02</div>
+              <h4>ATS &amp; Keyword Check</h4>
+              <p>Deterministic keyword scoring + Gemini evaluation highlight structural and role gaps.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 03</div>
+              <h4>STAR Bullet Co-Pilot</h4>
+              <p>Transforms passive project notes into crisp Situation-Task-Action-Result impact bullets.</p>
+            </div>
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-node">
+              <div class="flow-node-step">Step 04</div>
+              <h4>Mock Interview Prompts</h4>
+              <p>Generates role-specific technical questions derived directly from candidate experience.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="project-gallery-section section-overlap">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="color:var(--amber); font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px;">Visual Documentation</div>
+            <h2>Interface <em class="serif-accent" style="color:var(--cobalt);">Overview</em></h2>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <div style="width:100%; height:100%; background:var(--ink-soft); display:grid; place-items:center; color:var(--amber); padding:24px; text-align:center;">
+                <div>
+                  <div style="font-size:48px; margin-bottom:12px;">📄</div>
+                  <div style="font-weight:700; font-size:15px;">TODO: Add ATS Scoring Screenshot</div>
+                  <div style="font-size:13px; color:var(--ink-subtle); margin-top:4px;">Browser PDF.js Extraction &amp; Keyword Breakdown</div>
+                </div>
+              </div>
+            </div>
+            <div class="gallery-caption">Fig 1.0 — Client-side resume dropzone, ATS scoring panel, and keyword feedback (TODO: screenshot).</div>
+          </div>
+
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <div style="width:100%; height:100%; background:var(--ink-soft); display:grid; place-items:center; color:var(--lime); padding:24px; text-align:center;">
+                <div>
+                  <div style="font-size:48px; margin-bottom:12px;">🎯</div>
+                  <div style="font-weight:700; font-size:15px;">TODO: Add STAR Co-Pilot Capture</div>
+                  <div style="font-size:13px; color:var(--ink-subtle); margin-top:4px;">Campus Placement Prep Mode</div>
+                </div>
+              </div>
+            </div>
+            <div class="gallery-caption">Fig 1.1 — AI Career Co-Pilot generating STAR bullets and mock interview prompts (TODO: screenshot).</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Outcomes Section -->
+    <section class="project-outcomes-section section-overlap">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div style="font-size:13px; font-weight:700; letter-spacing:var(--tracking-caps); text-transform:uppercase; margin-bottom:12px; color:var(--amber);">Institutional Usage</div>
+            <h2>Real-World <em class="serif-accent" style="color:var(--cobalt);">Impact</em></h2>
+          </div>
+        </div>
+
+        <div class="outcomes-grid">
+          <div class="outcome-card">
+            <div class="outcome-stat">VSB Campus</div>
+            <h4>Senior Placement Prep</h4>
+            <p>Used by V S B College of Engineering Technical Campus to analyse senior students' resumes for placement preparation.</p>
+          </div>
+
+          <div class="outcome-card">
+            <div class="outcome-stat">3 Formats</div>
+            <h4>Local Parsing</h4>
+            <p>Extracts PDF, DOCX, and TXT resumes cleanly client-side without external document storage.</p>
+          </div>
+
+          <div class="outcome-card">
+            <div class="outcome-stat">Resilient</div>
+            <h4>Offline-Friendly Design</h4>
+            <p>Graceful local fallback logic and resilient Gemini API handling for unpredictable networks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Navigation -->
+    <nav class="next-project-nav section-overlap" aria-label="Next Project">
+      <div class="container next-nav-inner">
+        <div>
+          <span style="font-size:13px; text-transform:uppercase; letter-spacing:var(--tracking-caps); color:var(--ink-subtle);">Up Next</span>
+          <h3 style="font-size:28px; margin-top:6px;">Autonomous Biped Walking Robot</h3>
+        </div>
+        <a href="biped-robot.html" class="next-nav-card" data-transition-color="var(--violet)">
+          <span>Explore System</span>
+          <span style="font-size:20px;">→</span>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/project-diagrams.js"></script>
+</body>
+</html>

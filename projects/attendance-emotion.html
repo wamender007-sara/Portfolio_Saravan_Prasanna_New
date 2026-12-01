@@ -62,19 +62,19 @@
         <div class="project-meta-grid">
           <div>
             <div class="meta-col-label">Role</div>
-            <div class="meta-col-val">Computer Vision Intern (Nxtsync)</div>
+            <div class="meta-col-val">ML Intern (Nxtsync · Jun–Jul 2026)</div>
           </div>
           <div>
             <div class="meta-col-label">Tech Stack</div>
-            <div class="meta-col-val">Python · OpenCV · PyTorch · FER2013 CNN</div>
+            <div class="meta-col-val">Python · OpenCV · Flask · SQLite · CNN · Chart.js</div>
           </div>
           <div>
-            <div class="meta-col-label">Timeline</div>
-            <div class="meta-col-val">2024 · Industry Deployment</div>
+            <div class="meta-col-label">Validation Set</div>
+            <div class="meta-col-val">1,350 Frames (CPU Only)</div>
           </div>
           <div>
             <div class="meta-col-label">Milestone</div>
-            <div class="meta-col-val" style="color:var(--lime);">94.73% Precision @ 20.5 FPS</div>
+            <div class="meta-col-val" style="color:var(--lime);">94.73% Precision @ ~20.5 FPS</div>
           </div>
         </div>
       </div>
@@ -85,23 +85,23 @@
       <div class="container narrative-grid">
         <div class="narrative-card">
           <span class="narrative-badge" style="background:rgba(255,107,74,0.2); color:var(--coral);">The Challenge</span>
-          <h3 style="margin-top:14px;">Compute Bottlenecks & GPU Dependency</h3>
+          <h3 style="margin-top:14px;">CPU Inference &amp; Variable Lighting</h3>
           <p>
-            Most modern deep facial recognition architectures require expensive discrete GPUs to run inference in real time. Deploying these on edge hardware or standard enterprise PCs causes severe latency lag, dropping frame rates to 3–5 FPS when multiple employees walk past.
+            Most deep facial recognition pipelines require costly discrete GPUs for responsive video analytics and degrade sharply under uneven indoor lighting conditions.
           </p>
           <p>
-            Additionally, traditional attendance systems only mark binary check-ins without measuring engagement or wellness trends.
+            Standard attendance tools also capture only binary check-in timestamps without providing privacy-safe affective classroom or workplace analytics.
           </p>
         </div>
 
         <div class="narrative-card">
           <span class="narrative-badge" style="background:rgba(198,255,61,0.3); color:#3d6100;">The Engineering Solution</span>
-          <h3 style="margin-top:14px;">Quantized CNN & Multi-Threaded Video Pipeline</h3>
+          <h3 style="margin-top:14px;">CLAHE Preprocessing + Offline Flask Pipeline</h3>
           <p>
-            Architected a multi-threaded processing pipeline decoupling camera frame ingestion from heavy neural inference. Leveraged quantized MobileNet facial feature extractors coupled with an optimized CNN classifier trained on FER2013.
+            Combined OpenCV Haar Cascade localization, CLAHE contrast normalization for variable lighting, and a FER2013 Convolutional Neural Network integrated into a lightweight Flask + SQLite web app.
           </p>
           <p>
-            By implementing temporal smoothing and dynamic bounding-box interpolation, the system achieves 20.5 FPS real-time processing on standard x86 and ARM CPUs with zero cloud latency.
+            Validated across 1,350 test frames—delivering 94.73% precision (93.99% F1) on face recognition and 87.4% F1 across 7 emotion classes at ~20.5 FPS on CPU only, paired with Chart.js live dashboards.
           </p>
         </div>
       </div>
@@ -192,20 +192,20 @@
         <div class="outcomes-grid">
           <div class="outcome-card">
             <div class="outcome-stat">94.73%</div>
-            <h4>Recognition Precision</h4>
-            <p>Verified across dynamic illumination and variable angle test sets with high fidelity.</p>
+            <h4>Face Precision (93.99% F1)</h4>
+            <p>Validated across 1,350 frames with CLAHE contrast normalization under variable lighting.</p>
           </div>
 
           <div class="outcome-card">
             <div class="outcome-stat">20.5 FPS</div>
-            <h4>CPU Frame Rate</h4>
-            <p>Sustained real-time inference speed on standard quad-core Intel/AMD office hardware.</p>
+            <h4>CPU-Only Inference</h4>
+            <p>Sustained offline Flask &amp; OpenCV pipeline without any discrete GPU requirement.</p>
           </div>
 
           <div class="outcome-card">
-            <div class="outcome-stat">7 States</div>
-            <h4>Affective Classes</h4>
-            <p>Classifies neutral, happy, surprise, sadness, anger, fear, and fatigue in real time.</p>
+            <div class="outcome-stat">87.4% F1</div>
+            <h4>7-Class Emotion Detection</h4>
+            <p>Classifies facial affect states using a FER2013 CNN with live SQLite &amp; Chart.js logging.</p>
           </div>
         </div>
       </div>
@@ -216,9 +216,9 @@
       <div class="container next-nav-inner">
         <div>
           <span style="font-size:13px; text-transform:uppercase; letter-spacing:var(--tracking-caps); color:var(--ink-subtle);">Up Next</span>
-          <h3 style="font-size:28px; margin-top:6px;">Autonomous Biped Walking Robot</h3>
+          <h3 style="font-size:28px; margin-top:6px;">AI-Powered Voice Assistant Robot</h3>
         </div>
-        <a href="biped-robot.html" class="next-nav-card" data-transition-color="var(--violet)">
+        <a href="ai-voice-companion.html" class="next-nav-card" data-transition-color="var(--cobalt)">
           <span>Explore System</span>
           <span style="font-size:20px;">→</span>
         </a>
