@@ -57,8 +57,11 @@ function initPreloader() {
 /* 2. GSAP Hero Motion & Blob Parallax */
 function initHeroMotion() {
   if (typeof gsap === 'undefined') return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   const blobs = document.querySelectorAll('.hero-blob');
+  const portraitBackdrop = document.querySelector('.hero-portrait-backdrop');
+
   window.addEventListener('mousemove', (e) => {
     const x = (e.clientX / window.innerWidth - 0.5) * 40;
     const y = (e.clientY / window.innerHeight - 0.5) * 40;
@@ -73,6 +76,16 @@ function initHeroMotion() {
         overwrite: 'auto'
       });
     });
+
+    if (portraitBackdrop) {
+      gsap.to(portraitBackdrop, {
+        x: x * -0.45,
+        y: y * -0.35,
+        duration: 1.8,
+        ease: 'power2.out',
+        overwrite: 'auto'
+      });
+    }
   });
 
   // Reveal Headline elements
